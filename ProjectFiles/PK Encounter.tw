@@ -8,6 +8,7 @@ You hear the footsteps getting louder and louder. You turn back drawing your wea
 <<elseif _pkChoice lte 100>>
 	<<mob pker2>>
 <</if>>
+<<combatMusic>>
 <</link>>
         
 

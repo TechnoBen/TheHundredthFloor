@@ -13,6 +13,7 @@ Locations:
 <<link [[Go inside the town|3rd town entarance]]>>
 <<dateadd '2m'>>
 <<set $location to "town">>
+<<townMusic>>
 <</link>>
 <<nobr>><<if $pathDone1 == true>><<link [[Path to the Frozen lake|Frozen lake]]>>
 <<dateadd '34m'>> <<set $curFatigue += 23>>

@@ -9,19 +9,23 @@
         <<mob boar1>>
         <<mob boar1>>
         <<mob boar1>>
-        <<goto "Combat remake">>
+        <<combatMusic>>
+<<goto "Combat remake">>
     <<elseif $mobAmount lte 15 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
         <<mob boar1>>
         <<mob boar1>>
         <<mob boar1>>
-        <<goto "Combat remake">>
+        <<combatMusic>>
+<<goto "Combat remake">>
     <<elseif $mobAmount lte 30 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
         <<mob boar1>>
         <<mob boar1>>
-        <<goto "Combat remake">>
+        <<combatMusic>>
+<<goto "Combat remake">>
     <<elseif $mobAmount lte 100 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
         <<mob boar1>>
-        <<goto "Combat remake">>
+        <<combatMusic>>
+<<goto "Combat remake">>
     <</if>>
 <</if>>
 <</widget>>
@@ -38,22 +42,26 @@
         <<mob ram>>
         <<mob boar2>>
         <<mob boar2>>
-        <<goto "Combat remake">>
+        <<combatMusic>>
+<<goto "Combat remake">>
     <<elseif $mobAmount lte 15 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
         <<mob boar2>>
         <<mob boar2>>
         <<mob boar2>>
         <<mob ram>>
-        <<goto "Combat remake">>
+        <<combatMusic>>
+<<goto "Combat remake">>
     <<elseif $mobAmount lte 30 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
         <<mob boar2>>
         <<mob ram>>
         <<mob boar2>>
-        <<goto "Combat remake">>
+        <<combatMusic>>
+<<goto "Combat remake">>
     <<elseif $mobAmount lte 100 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
         <<mob boar2>>
         <<mob ram>>
-        <<goto "Combat remake">>
+        <<combatMusic>>
+<<goto "Combat remake">>
     <</if>>
 <</if>>
 <</widget>>
@@ -65,15 +73,18 @@
         <<if $mobAmount lte 5 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
             <<mob plantMonster>>
             <<mob rabbit>>
-            <<goto "Combat remake">>
+            <<combatMusic>>
+<<goto "Combat remake">>
         <<elseif $mobAmount lte 30 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
             <<goto "Dungeon1">>
         <<elseif $mobAmount lte 60 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
             <<mob plantMonster>>
-            <<goto "Combat remake">>
+            <<combatMusic>>
+<<goto "Combat remake">>
         <<elseif $mobAmount lte 100 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
             <<mob rabbit>>
-            <<goto "Combat remake">>
+            <<combatMusic>>
+<<goto "Combat remake">>
         <</if>>
     <</if>>
 <</widget>>
@@ -85,15 +96,18 @@
         <<if $mobAmount lte 5 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
             <<mob plantMonster>>
             <<mob rabbit>>
-            <<goto "Combat remake">>
+            <<combatMusic>>
+<<goto "Combat remake">>
         <<elseif $mobAmount lte 30 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
             <<goto "Dungeon1">>
         <<elseif $mobAmount lte 60 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
             <<mob plantMonster>>
-            <<goto "Combat remake">>
+            <<combatMusic>>
+<<goto "Combat remake">>
         <<elseif $mobAmount lte 100 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
             <<mob rabbit>>
-            <<goto "Combat remake">>
+            <<combatMusic>>
+<<goto "Combat remake">>
         <</if>>
     <</if>>
 <</widget>>
@@ -106,19 +120,23 @@
         	<<mob skeletonWarrior>>
             <<mob skeletonWarrior>>
             <<mob skeleton>>
-            <<goto "Combat remake">>
+            <<combatMusic>>
+<<goto "Combat remake">>
         <<elseif $mobAmount lte 15 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
             <<mob skeletonWarrior>>
             <<mob skeletonWarrior>>
             <<mob skeletonWarrior>>
-            <<goto "Combat remake">>
+            <<combatMusic>>
+<<goto "Combat remake">>
         <<elseif $mobAmount lte 30 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
             <<mob skeletonWarrior>>
             <<mob skeletonWarrior>>
-            <<goto "Combat remake">>
+            <<combatMusic>>
+<<goto "Combat remake">>
         <<elseif $mobAmount lte 100 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
             <<mob skeletonWarrior>>
-            <<goto "Combat remake">>
+            <<combatMusic>>
+<<goto "Combat remake">>
         <</if>>
     <</if>>
  <</widget>>
@@ -129,14 +147,17 @@
         <<mob skeleton>>
         <<mob skeleton>>
         <<mob skeleton>>
-        <<goto "Combat remake">>
+        <<combatMusic>>
+<<goto "Combat remake">>
     <<elseif $mobAmount lte 30 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
         <<mob skeleton>>
         <<mob skeleton>>
-        <<goto "Combat remake">>
+        <<combatMusic>>
+<<goto "Combat remake">>
     <<elseif $mobAmount lte 100 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
         <<mob skeleton>>
-        <<goto "Combat remake">>
+        <<combatMusic>>
+<<goto "Combat remake">>
     <</if>>
 <</widget>>
 
@@ -151,14 +172,17 @@
        	<<mob skeleton>>
 		<<mob skeleton>>
    		<<mob skeleton>>
-    	<<goto "Combat remake">>
+    	<<combatMusic>>
+<<goto "Combat remake">>
    	<<elseif $mobAmount lte 30 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
         <<mob skeleton>>
     	<<mob skeleton>>
-		<<goto "Combat remake">>
+		<<combatMusic>>
+<<goto "Combat remake">>
     <<elseif $mobAmount lte 100 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
        	<<mob skeleton>>
-		<<goto "Combat remake">>
+		<<combatMusic>>
+<<goto "Combat remake">>
 	<</if>>
 <</if>>
 <</widget>>
@@ -171,15 +195,18 @@
     	    <<mob wolf1>>
             <<mob wolf1>>
 	    	<<mob wolf2>>
-            <<goto "Combat remake">>
+            <<combatMusic>>
+<<goto "Combat remake">>
         <<elseif $mobAmount lte 45 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
             <<mob wolf2>>
             <<mob wolf1>>
-            <<goto "Combat remake">>
+            <<combatMusic>>
+<<goto "Combat remake">>
         <<elseif $mobAmount lte 100 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
             <<mob wolf1>>
             <<mob wolf3>>
-            <<goto "Combat remake">>
+            <<combatMusic>>
+<<goto "Combat remake">>
         <</if>>
     <</if>>
 <</widget>>
@@ -192,19 +219,23 @@
     	    <<mob wolf3>>
             <<mob wolf3>>
 	    	<<mob wolf4>>
-            <<goto "Combat remake">>
+            <<combatMusic>>
+<<goto "Combat remake">>
         <<elseif $mobAmount lte 22 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
             <<mob wolf3>>
             <<mob wolf4>>
             <<mob wolf2>>
-            <<goto "Combat remake">>
+            <<combatMusic>>
+<<goto "Combat remake">>
         <<elseif $mobAmount lte 45 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
             <<mob wolf1>>
             <<mob wolf3>>
-            <<goto "Combat remake">>
+            <<combatMusic>>
+<<goto "Combat remake">>
         <<elseif $mobAmount lte 100 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
             <<mob wolf1>>
-            <<goto "Combat remake">>
+            <<combatMusic>>
+<<goto "Combat remake">>
         <</if>>
     <</if>>
 <</widget>>
@@ -219,24 +250,29 @@
             <<mob wolf3>>
 	    	<<mob wolf1>>
             <<mob wolf1>>
-            <<goto "Combat remake">>
+            <<combatMusic>>
+<<goto "Combat remake">>
         <<elseif $mobAmount lte 11 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
             <<mob wolf3>>
             <<mob wolf3>>
 	    	<<mob wolf4>>
-            <<goto "Combat remake">>
+            <<combatMusic>>
+<<goto "Combat remake">>
         <<elseif $mobAmount lte 22 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
             <<mob wolf3>>
             <<mob wolf4>>
             <<mob wolf2>>
-            <<goto "Combat remake">>
+            <<combatMusic>>
+<<goto "Combat remake">>
         <<elseif $mobAmount lte 45 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
             <<mob wolf1>>
             <<mob wolf3>>
-            <<goto "Combat remake">>
+            <<combatMusic>>
+<<goto "Combat remake">>
         <<elseif $mobAmount lte 100 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
             <<mob wolf1>>
-            <<goto "Combat remake">>
+            <<combatMusic>>
+<<goto "Combat remake">>
         <</if>>
     <</if>>
 <</widget>>
@@ -250,10 +286,12 @@
         <<elseif $mobAmount lte 22 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
         	<<mob oni>>
             <<mob oni>>
-            <<goto "Combat remake">>
+            <<combatMusic>>
+<<goto "Combat remake">>
         <<elseif $mobAmount lte 100 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
             <<mob oni>>
-            <<goto "Combat remake">>
+            <<combatMusic>>
+<<goto "Combat remake">>
         <</if>>
     <</if>>
 <</widget>>
@@ -266,17 +304,21 @@
         	<<mob poisonousLizard>>
             <<mob boulderGuardian>>
             <<mob poisonousLizard>>
-            <<goto "Combat remake">>
+            <<combatMusic>>
+<<goto "Combat remake">>
         <<elseif $mobAmount lte 40 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
             <<mob poisonousLizard>>
             <<mob boulderGuardian>>
-            <<goto "Combat remake">>
+            <<combatMusic>>
+<<goto "Combat remake">>
         <<elseif $mobAmount lte 70 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
             <<mob boulderGuardian>>
-            <<goto "Combat remake">>
+            <<combatMusic>>
+<<goto "Combat remake">>
         <<elseif $mobAmount lte 100 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
             <<mob poisonousLizard>>
-            <<goto "Combat remake">>
+            <<combatMusic>>
+<<goto "Combat remake">>
         <</if>>
     <</if>>
 <</widget>>

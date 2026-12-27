@@ -7,6 +7,7 @@ STM: $NPCs.BlackWolf.CurSTM/$NPCs.BlackWolf.MaxSTM
 
 STR: S: $NPCs.BlackWolf.SlashSTR P: $NPCs.BlackWolf.PierceSTR | needed <<print $NPCs.BlackWolf.STRgoalMax.toFixed(0) - $NPCs.BlackWolf.STRgoal.toFixed(0)>> meat until stat level up
 Boar: <<link "+1">>
+<<audio "menuClick" volume 0.6 play>>
 <<if $boarMeat >= 1>>
 	<<set $boarMeat -= 1>>
     <<set $NPCs.BlackWolf.STRgoal += 1>>
@@ -17,6 +18,7 @@ Boar: <<link "+1">>
 	<</script>>
 <</if>>
 <</link>> | <<link "+5">>
+<<audio "menuClick" volume 0.6 play>>
 <<if $boarMeat >= 5>>
 	<<set $boarMeat -= 5>>
     <<set $NPCs.BlackWolf.STRgoal += 5>>
@@ -27,6 +29,7 @@ Boar: <<link "+1">>
 	<</script>>
 <</if>>
 <</link>> | <<link "+10">>
+<<audio "menuClick" volume 0.6 play>>
 <<if $boarMeat >= 10>>
 	<<set $boarMeat -= 10>>
     <<set $NPCs.BlackWolf.STRgoal += 10>>
@@ -37,6 +40,7 @@ Boar: <<link "+1">>
 	<</script>>
 <</if>>
 <</link>> | <<link "All">>
+<<audio "menuClick" volume 0.6 play>>
 <<if $boarMeat >= 1>>
     <<set $NPCs.BlackWolf.STRgoal += $boarMeat>>
     <<set $boarMeat -= $boarMeat>>
@@ -48,6 +52,7 @@ Boar: <<link "+1">>
 <</if>>
 <</link>>
 Ragout: <<link "+1">>
+<<audio "menuClick" volume 0.6 play>>
 <<if $ragoutMeat >= 1>>
 	<<set $ragoutMeat -= 1>>
     <<set $NPCs.BlackWolf.STRgoal += 1>>
@@ -58,6 +63,7 @@ Ragout: <<link "+1">>
 	<</script>>
 <</if>>
 <</link>> | <<link "+5">>
+<<audio "menuClick" volume 0.6 play>>
 <<if $ragoutMeat >= 5>>
 	<<set $ragoutMeat -= 5>>
     <<set $NPCs.BlackWolf.STRgoal += 5>>
@@ -68,6 +74,7 @@ Ragout: <<link "+1">>
 	<</script>>
 <</if>>
 <</link>> | <<link "+10">>
+<<audio "menuClick" volume 0.6 play>>
 <<if $ragoutMeat >= 10>>
 	<<set $ragoutMeat -= 10>>
     <<set $NPCs.BlackWolf.STRgoal += 10>>
@@ -78,6 +85,7 @@ Ragout: <<link "+1">>
 	<</script>>
 <</if>>
 <</link>> | <<link "All">>
+<<audio "menuClick" volume 0.6 play>>
 <<if $ragoutMeat >= 1>>
     <<set $NPCs.BlackWolf.STRgoal += $ragoutMeat>>
     <<set $ragoutMeat -= $ragoutMeat>>
@@ -91,6 +99,7 @@ Ragout: <<link "+1">>
 
 DEF: S: $NPCs.BlackWolf.SlashDEF P: $NPCs.BlackWolf.PierceDEF B: $NPCs.BlackWolf.BluntDEF | needed <<print $NPCs.BlackWolf.DEFgoalMax.toFixed(0) - $NPCs.BlackWolf.DEFgoal.toFixed(0)>> meat until stat level up
 Boar: <<link "+1">>
+<<audio "menuClick" volume 0.6 play>>
 <<if $boarMeat >= 1>>
 	<<set $boarMeat -= 1>>
     <<set $NPCs.BlackWolf.DEFgoal += 1>>
@@ -101,6 +110,7 @@ Boar: <<link "+1">>
 	<</script>>
 <</if>>
 <</link>> | <<link "+5">>
+<<audio "menuClick" volume 0.6 play>>
 <<if $boarMeat >= 5>>
 	<<set $boarMeat -= 5>>
     <<set $NPCs.BlackWolf.DEFgoal += 5>>
@@ -111,6 +121,7 @@ Boar: <<link "+1">>
 	<</script>>
 <</if>>
 <</link>> | <<link "+10">>
+<<audio "menuClick" volume 0.6 play>>
 <<if $boarMeat >= 10>>
 	<<set $boarMeat -= 10>>
     <<set $NPCs.BlackWolf.DEFgoal += 10>>
@@ -121,6 +132,7 @@ Boar: <<link "+1">>
 	<</script>>
 <</if>>
 <</link>> | <<link "All">>
+<<audio "menuClick" volume 0.6 play>>
 <<if $boarMeat >= 1>>
     <<set $NPCs.BlackWolf.DEFgoal += $boarMeat>>
     <<set $boarMeat -= $boarMeat>>
@@ -132,6 +144,7 @@ Boar: <<link "+1">>
 <</if>>
 <</link>>
 Ragout: <<link "+1">>
+<<audio "menuClick" volume 0.6 play>>
 <<if $ragoutMeat >= 1>>
 	<<set $ragoutMeat -= 1>>
     <<set $NPCs.BlackWolf.DEFgoal += 1>>
@@ -142,6 +155,7 @@ Ragout: <<link "+1">>
 	<</script>>
 <</if>>
 <</link>> | <<link "+5">>
+<<audio "menuClick" volume 0.6 play>>
 <<if $ragoutMeat >= 5>>
 	<<set $ragoutMeat -= 5>>
     <<set $NPCs.BlackWolf.DEFgoal += 5>>
@@ -152,6 +166,7 @@ Ragout: <<link "+1">>
 	<</script>>
 <</if>>
 <</link>> | <<link "+10">>
+<<audio "menuClick" volume 0.6 play>>
 <<if $ragoutMeat >= 10>>
 	<<set $ragoutMeat -= 10>>
     <<set $NPCs.BlackWolf.DEFgoal += 10>>
@@ -162,6 +177,7 @@ Ragout: <<link "+1">>
 	<</script>>
 <</if>>
 <</link>> | <<link "All">>
+<<audio "menuClick" volume 0.6 play>>
 <<if $ragoutMeat >= 1>>
     <<set $NPCs.BlackWolf.DEFgoal += $ragoutMeat>>
     <<set $ragoutMeat -= $ragoutMeat>>
@@ -175,6 +191,7 @@ Ragout: <<link "+1">>
 
 DEX: $NPCs.BlackWolf.DEX | needed <<print $NPCs.BlackWolf.DEXgoalMax.toFixed(0) - $NPCs.BlackWolf.DEXgoal.toFixed(0)>> meat until stat level up
 Boar: <<link "+1">>
+<<audio "menuClick" volume 0.6 play>>
 <<if $boarMeat >= 1>>
 	<<set $boarMeat -= 1>>
     <<set $NPCs.BlackWolf.DEXgoal += 1>>
@@ -185,6 +202,7 @@ Boar: <<link "+1">>
 	<</script>>
 <</if>>
 <</link>> | <<link "+5">>
+<<audio "menuClick" volume 0.6 play>>
 <<if $boarMeat >= 5>>
 	<<set $boarMeat -= 5>>
     <<set $NPCs.BlackWolf.DEXgoal += 5>>
@@ -195,6 +213,7 @@ Boar: <<link "+1">>
 	<</script>>
 <</if>>
 <</link>> | <<link "+10">>
+<<audio "menuClick" volume 0.6 play>>
 <<if $boarMeat >= 10>>
 	<<set $boarMeat -= 10>>
     <<set $NPCs.BlackWolf.DEXgoal += 10>>
@@ -205,6 +224,7 @@ Boar: <<link "+1">>
 	<</script>>
 <</if>>
 <</link>> | <<link "All">>
+<<audio "menuClick" volume 0.6 play>>
 <<if $boarMeat >= 1>>
     <<set $NPCs.BlackWolf.DEXgoal += $boarMeat>>
     <<set $boarMeat -= $boarMeat>>
@@ -216,6 +236,7 @@ Boar: <<link "+1">>
 <</if>>
 <</link>>
 Ragout: <<link "+1">>
+<<audio "menuClick" volume 0.6 play>>
 <<if $ragoutMeat >= 1>>
 	<<set $ragoutMeat -= 1>>
     <<set $NPCs.BlackWolf.DEXgoal += 1>>
@@ -226,6 +247,7 @@ Ragout: <<link "+1">>
 	<</script>>
 <</if>>
 <</link>> | <<link "+5">>
+<<audio "menuClick" volume 0.6 play>>
 <<if $ragoutMeat >= 5>>
 	<<set $ragoutMeat -= 5>>
     <<set $NPCs.BlackWolf.DEXgoal += 5>>
@@ -236,6 +258,7 @@ Ragout: <<link "+1">>
 	<</script>>
 <</if>>
 <</link>> | <<link "+10">>
+<<audio "menuClick" volume 0.6 play>>
 <<if $ragoutMeat >= 10>>
 	<<set $ragoutMeat -= 10>>
     <<set $NPCs.BlackWolf.DEXgoal += 10>>
@@ -246,6 +269,7 @@ Ragout: <<link "+1">>
 	<</script>>
 <</if>>
 <</link>> | <<link "All">>
+<<audio "menuClick" volume 0.6 play>>
 <<if $ragoutMeat >= 1>>
     <<set $NPCs.BlackWolf.DEXgoal += $ragoutMeat>>
     <<set $ragoutMeat -= $ragoutMeat>>
@@ -259,6 +283,7 @@ Ragout: <<link "+1">>
 
 INT: $NPCs.BlackWolf.INT | needed <<print $NPCs.BlackWolf.INTgoalMax.toFixed(0) - $NPCs.BlackWolf.INTgoal.toFixed(0)>> meat until stat level up
 Boar: <<link "+1">>
+<<audio "menuClick" volume 0.6 play>>
 <<if $boarMeat >= 1>>
 	<<set $boarMeat -= 1>>
     <<set $NPCs.BlackWolf.INTgoal += 1>>
@@ -269,6 +294,7 @@ Boar: <<link "+1">>
 	<</script>>
 <</if>>
 <</link>> | <<link "+5">>
+<<audio "menuClick" volume 0.6 play>>
 <<if $boarMeat >= 5>>
 	<<set $boarMeat -= 5>>
     <<set $NPCs.BlackWolf.INTgoal += 5>>
@@ -279,6 +305,7 @@ Boar: <<link "+1">>
 	<</script>>
 <</if>>
 <</link>> | <<link "+10">>
+<<audio "menuClick" volume 0.6 play>>
 <<if $boarMeat >= 10>>
 	<<set $boarMeat -= 10>>
     <<set $NPCs.BlackWolf.INTgoal += 10>>
@@ -289,6 +316,7 @@ Boar: <<link "+1">>
 	<</script>>
 <</if>>
 <</link>> | <<link "All">>
+<<audio "menuClick" volume 0.6 play>>
 <<if $boarMeat >= 1>>
     <<set $NPCs.BlackWolf.INTgoal += $boarMeat>>
     <<set $boarMeat -= $boarMeat>>
@@ -300,6 +328,7 @@ Boar: <<link "+1">>
 <</if>>
 <</link>>
 Ragout: <<link "+1">>
+<<audio "menuClick" volume 0.6 play>>
 <<if $ragoutMeat >= 1>>
 	<<set $ragoutMeat -= 1>>
     <<set $NPCs.BlackWolf.INTgoal += 1>>
@@ -310,6 +339,7 @@ Ragout: <<link "+1">>
 	<</script>>
 <</if>>
 <</link>> | <<link "+5">>
+<<audio "menuClick" volume 0.6 play>>
 <<if $ragoutMeat >= 5>>
 	<<set $ragoutMeat -= 5>>
     <<set $NPCs.BlackWolf.INTgoal += 5>>
@@ -320,6 +350,7 @@ Ragout: <<link "+1">>
 	<</script>>
 <</if>>
 <</link>> | <<link "+10">>
+<<audio "menuClick" volume 0.6 play>>
 <<if $ragoutMeat >= 10>>
 	<<set $ragoutMeat -= 10>>
     <<set $NPCs.BlackWolf.INTgoal += 10>>
@@ -330,6 +361,7 @@ Ragout: <<link "+1">>
 	<</script>>
 <</if>>
 <</link>> | <<link "All">>
+<<audio "menuClick" volume 0.6 play>>
 <<if $ragoutMeat >= 1>>
     <<set $NPCs.BlackWolf.INTgoal += $ragoutMeat>>
     <<set $ragoutMeat -= $ragoutMeat>>
@@ -342,6 +374,7 @@ Ragout: <<link "+1">>
 <</link>>
 
 <<link [[Go back|Cave 2.2]]>>
+	<<audio "menuClick" volume 0.6 play>>
 <</link>>
 
 

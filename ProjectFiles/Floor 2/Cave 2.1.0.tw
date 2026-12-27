@@ -5,6 +5,7 @@ The wolf starts running to you.
 1. <<link [[Fight it|Combat remake]]>>
 	<<mob blackWolf>>
     <<set $wolfTame to 0>>
+    <<combatMusic>>
     <<set $lastVisitedPassage to "Cave 2.1">>
 <</link>>
 2. <<link [[Run away|Cave 2.1]]>>

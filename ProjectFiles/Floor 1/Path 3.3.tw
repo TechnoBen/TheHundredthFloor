@@ -48,15 +48,19 @@ You can:
             <<mob plantMonster>>
             <<mob plantMonster>>
             <<mob plantMonster>>
+            <<combatMusic>>
         <<elseif _mobAmount lte 15>>
             <<mob plantMonster>>
             <<mob plantMonster>>
             <<mob rabbit>>
+            <<combatMusic>>
         <<elseif _mobAmount lte 30>>
             <<mob plantMonster>>
             <<mob plantMonster>>
+            <<combatMusic>>
         <<elseif _mobAmount lte 100>>
             <<mob plantMonster>>
+            <<combatMusic>>
         <</if>>
 <</link>>
 <<if $axe1 == true>>\

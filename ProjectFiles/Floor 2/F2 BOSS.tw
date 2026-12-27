@@ -19,6 +19,7 @@ This floor boss has already been defeated... It can't be killed it twice.
     <<set $F2Left to true>>
     <<set $F2Right to true>>
     <<set $F2Body to true>>
+    <<bossMusic>>
 <</link>>
 <</if>>
 <</nobr>>

@@ -21,14 +21,14 @@ You can:
     	    <<mob wolf1>>
             <<mob wolf1>>
 	    	<<mob wolf2>>
-            <<goto "Combat remake">>
+            <<combatMusic>>
         <<elseif _mobAmount lte 45 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
             <<mob wolf2>>
             <<mob wolf1>>
-            <<goto "Combat remake">>
+            <<combatMusic>>
         <<elseif _mobAmount lte 100 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
             <<mob wolf1>>
-            <<goto "Combat remake">>
+            <<combatMusic>>
         <</if>>
     <</if>>
 <<dateadd '10m'>>
@@ -47,6 +47,7 @@ Directions:
 <<dateadd '1h'>>
 <<set $curFatigue += 150>>
 <</if>>
+<<dungeonMusic>>
 <</link>>
 2. <<link [[Go down the path]]>>
 <<dateadd '30m'>>

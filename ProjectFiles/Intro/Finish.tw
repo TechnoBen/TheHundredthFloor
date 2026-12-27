@@ -25,18 +25,27 @@ DEX: $DEX
 INT: $INT
 
 You have $Points points.
-<<link [[Use your points|Stat points]]>> <<set $lastVisitedPassage1 to "Finish">> <</link>>
-<<link [[Change your personality|Personality selection]]>> <<set $lastVisitedPassage5 to "Finish">> <</link>>
+<<link [[Use your points|Stat points]]>> <<set $lastVisitedPassage1 to "Finish">> <<audio "menuClick" volume 0.6 play>> <</link>>
+<<link [[Change your personality|Personality selection]]>> <<audio "menuClick" volume 0.6 play>> <<set $lastVisitedPassage5 to "Finish">> <</link>>
 
 Use your achievement points:
-<<link [[Achievements points]]>> <</link>>
+<<link [[Achievements points]]>> 
+   <<audio "menuClick" volume 0.6 play>>
+<</link>>
 
 (EXPERIMENTAL)
 Customize the game:
 <<link [[Game customization]]>>
+   <<audio "menuClick" volume 0.6 play>>
 <</link>>
 
 <<link [[Start the game]]>>
+   <<audio ":playing" fadeoverto 2 0>>
+   <<timed 2s>>
+      <<audio ":playing" stop>>
+   <</timed>>
+   <<audio "town3" loop volume 0.3 fadeoverto 3 1>>
+   <<audio "menuClick" volume 0.6 play>>
 <<set $curHunger -= 100>>
 <<set $curFatigue to 0>>
 <<set $location to "start">>

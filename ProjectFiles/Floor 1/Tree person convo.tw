@@ -65,6 +65,7 @@
       <span class="Asteria">"There's no need to but thanks."</span> she says walking to her living room. There are a bunch of dead flowers, a few boxes on the floor, clothes all over and other stuff. She sits down on the couch and later on lays down on it. <span class="Asteria">"You can take a book if you want to read something. I will just try to sleep."</span> she closes her eyes. Ten seconds after that she falls asleep...
     <<link [[Continue|Asteria house living room]]>>
       <<dateadd '120m'>>
+      <<houseMusic>>
       <<run $AsteriaEvents.push("15 points")>>
       <<run $AsteriaEvents.push("Asteria house unlocked")>>
     <</link>>

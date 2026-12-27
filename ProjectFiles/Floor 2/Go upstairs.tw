@@ -22,6 +22,7 @@ You went upstairs. There are at least 10 rooms with 3 of them being free.
 <<if $paidForInn1 == true>>
 You can:
 1. <<link [[Go to your Inn room.|Inn room]]>>
+	<<houseMusic>>
 <<set $lastVisitedPassage1 to "Inn room">>
 <</link>>
 <<elseif $paidForInn1 == false>>

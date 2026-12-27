@@ -10,6 +10,7 @@ You notice players going down the path. You remember that it leads to the 2nd to
 <</nobr>>
 Directions:
 1. <<link [[Go back to town|Town entarance]]>>
+<<townMusic>>
 <<dateadd '2m'>>
 <<set $location to "town">>
 <</link>>
@@ -23,15 +24,19 @@ You can:
         <<mob boar1>>
         <<mob boar1>>
         <<mob boar1>>
+        <<combatMusic>>
     <<elseif _mobAmount lte 15>>
     	<<mob boar1>>
         <<mob boar1>>
         <<mob boar1>>
+        <<combatMusic>>
     <<elseif _mobAmount lte 30>>
     	<<mob boar1>>
         <<mob boar1>>
+        <<combatMusic>>
     <<elseif _mobAmount lte 100>>
     	<<mob boar1>>
+        <<combatMusic>>
     <</if>>
 	<<dateadd '10m'>>
 	<<set $curFatigue += 10>>

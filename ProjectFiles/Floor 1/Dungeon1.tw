@@ -5,6 +5,7 @@ Directions:
 <<link [[Go in|Dungeon1.1]]>>
 <<set $location to "dungeon">>
 <<set $lastVisitedPassage to "Dungeon1">>
+<<dungeonMusic>>
 <</link>>
 <<link "Go back">>
 <<goto "Path 3.1">>

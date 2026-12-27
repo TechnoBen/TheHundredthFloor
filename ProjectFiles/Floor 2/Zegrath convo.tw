@@ -12,7 +12,7 @@
 <<link [[Draw your sword out|Combat remake]]>>
 <<set $lastVisitedPassage to "House 1">>
 <<zegrath>><</zegrath>>
-<<goto "Combat remake">>
+<<combatMusic>>
 <</link>>
 <<else>>
 "Nothing much... Wanna talk?"<<set _zegrathRNGTxt to kitsuneRNG(1, 100)>>

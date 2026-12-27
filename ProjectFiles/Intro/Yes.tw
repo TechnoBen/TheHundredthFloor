@@ -1,5 +1,5 @@
 :: Yes {"position":"100,1325","size":"100,100"}
-You click on [[Yes]] and you get sent to a room. You look around to see your sister there. In the room there's a small coffee table, a couch and a TV. It doesn't look super fancy but It looks nice.
+You click on <<link [[Yes]]>><<audio "menuClick" volume 0.6 play>><</link>>>> and you get sent to a room. You look around to see your sister there. In the room there's a small coffee table, a couch and a TV. It doesn't look super fancy but It looks nice.
 
 <span class="radiant">"You finally came. Took you a while."</span> she said annoyed.
 "Thanks for the sandwich." you respond as you look at the countdown. It says that there's 1:30 minutes left.
@@ -20,6 +20,7 @@ You click on [[Yes]] and you get sent to a room. You look around to see your sis
 <<set $armorPierceDEF += 1>>
 <<set $location to "town">>
 <<set $weaponType to "Short sword">>
+<<audio "menuClick" volume 0.6 play>>
 <</link>>
 
 

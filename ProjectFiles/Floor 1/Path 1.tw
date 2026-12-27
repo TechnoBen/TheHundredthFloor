@@ -33,18 +33,22 @@ You can:
             <<mob boar1>>
             <<mob boar1>>
             <<mob boar1>>
+            <<combatMusic>>
             <<goto "Combat remake">>
         <<elseif _mobAmount lte 15 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
             <<mob boar1>>
             <<mob boar1>>
             <<mob boar1>>
+            <<combatMusic>>
             <<goto "Combat remake">>
         <<elseif _mobAmount lte 30 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
             <<mob boar1>>
             <<mob boar1>>
+            <<combatMusic>>
             <<goto "Combat remake">>
         <<elseif _mobAmount lte 100 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
             <<mob boar1>>
+            <<combatMusic>>
             <<goto "Combat remake">>
         <</if>>
 <<dateadd '10m'>>

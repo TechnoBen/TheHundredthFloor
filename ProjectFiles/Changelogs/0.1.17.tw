@@ -3,9 +3,13 @@
 
 - Added an option to make the sidebar buttons horizontal instead of vertical
 - Reworked the inventory system and every item
+ - You now have access to equiping items into both of your hands, hips, back and so on.
+ - Helmet slot
+ - Necklace slot
 - Reworked the sprites and paper doll system
 - Reworked the player stats by a bit to add necklaces, helmets and left hand slot.
 - Added limb loss (arms only)
+- Added music integration into the game. You can now add your own music into the game by copy pasting an audio pack from the discord server.
 
 - Fixed the Black wolf dealing 8 pierce and slash str as an enemy
 

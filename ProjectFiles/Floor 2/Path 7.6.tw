@@ -8,6 +8,7 @@ You can see an entarance to a cave.
 <<set $location to "cave1">>
     <<set $lastVisitedPassage to "Cave 1.1">>
 <<SnowPlains2>>
+<<dungeonMusic>>
 <</link>>
 2. <<link [[Go back|Path 7.4]]>>
 <<dateadd '15m'>>

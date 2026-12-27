@@ -16,6 +16,7 @@ Directions:
 
 Locations:
 1. <<link [[Go to Oakhearts|2nd town entarance]]>>
+<<townMusic>>
 <<dateadd '2m'>>
 <<set $location to "town">>
 <</link>>

@@ -25,6 +25,7 @@ He is wearing light armor and has 2 swords on his back.
 <<set $CurFear += 50>>
 <<set $lastVisitedPassage to "House 1">>
 <<zegrath>><</zegrath>>
+<<combatMusic>>
 <<goto "Combat remake">>
 <</link>>
 <</replace>><</link>>

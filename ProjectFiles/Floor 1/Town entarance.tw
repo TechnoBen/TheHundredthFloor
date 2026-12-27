@@ -11,6 +11,7 @@ Directions:
 2. <<link [[Go to the Plains|Plains]]>>
 <<dateadd '2m'>> <<set $location to "plains">>
 <<set $lastVisitedPassage to "Plains">>
+<<travelMusic>>
 <</link>>
 
 Locations:

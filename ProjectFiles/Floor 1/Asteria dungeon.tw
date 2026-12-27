@@ -1,4 +1,4 @@
-:: Asteria dungeon {"position":"3425,1400","size":"100,100"}
+:: Asteria dungeon {"position":"3300,1400"}
 <<set _asteriaRNGTxt to kitsuneRNG(1, 100)>><<if _asteriaRNGTxt lte 50>>\
 You find Asteria in the corridor of the dungeon. She seems te be taking a break, leaning against the wall. <span class="Asteria">"Man those stairs take so long to go down to..."</span> she mutters to herself. She then notices you and waves at you with a smile on her face.
 You approach her, "Hey, Asteria. Going to the forest?" you ask.

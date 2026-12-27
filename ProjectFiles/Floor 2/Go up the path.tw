@@ -5,6 +5,7 @@ As you walk by you notice a huge tree in that is taking a huge part of the path.
 You can:
 <<link [[Enter the tree|Library 1]]>>
 	<<dateadd '1m'>>
+	<<townMusic>>
 <</link>>
 
 Directions:

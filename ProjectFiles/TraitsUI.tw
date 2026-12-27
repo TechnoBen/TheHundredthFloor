@@ -14,6 +14,7 @@ Dialog.setup("Stats", "stats");
 Dialog.wiki(Story.get("Stats").processText());
 Dialog.open();
 <</script>>
+<<audio "menuClick" volume 0.6 play>>
 <</button>>
 <<button "Skills">>
 <<script>>
@@ -21,6 +22,7 @@ Dialog.setup("skills", "Skills");
 Dialog.wiki(Story.get("Skills").processText());
 Dialog.open();
 <</script>>
+<<audio "menuClick" volume 0.6 play>>
 <</button>>
 <<button "Game stats">>
 <<script>>
@@ -28,6 +30,7 @@ Dialog.setup("Game stats", "gmstat");
 Dialog.wiki(Story.get("Game stats").processText());
 Dialog.open();
 <</script>>
+<<audio "menuClick" volume 0.6 play>>
 <</button>>
 </div>
 

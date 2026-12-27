@@ -6,6 +6,7 @@ You take them and the chest grows legs.
 	<<mob mimic1>>
     <<set $hpPOT1 += 2>>
     <<set $Coins += 350>>
+    <<combatMusic>>
 <</link>>
 
 

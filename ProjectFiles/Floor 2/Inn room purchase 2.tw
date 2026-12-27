@@ -23,6 +23,7 @@ UI.alert("You dont have enough col!");
 You can:
 1. <<link [[Go to your Inn room.|Inn room 2]]>>
 <<set $lastVisitedPassage1 to "Inn room 2">>
+<<houseMusic>>
 <</link>>
 <<elseif $paidForInn3 == false>>
 1. Renting a room costs: 500 col per day.

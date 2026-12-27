@@ -34,6 +34,7 @@ Directions:
 Locations:
 <<link [[Check out the house|House 1]]>>
 	<<dateadd "1m">>
+	<<houseMusic>>
 <</link>>
 <<link [[Go inside the cave|Cave 2.1]]>>
 	<<dateadd "3m">>

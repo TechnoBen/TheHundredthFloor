@@ -4,6 +4,7 @@ You go accross the lake using the bridge and then went to the house.
 1. <<link [[Knock on the door|House 1.1]]>>
 <</link>>
 2. <<link [[Go back|Frozen lake]]>>
+    <<travelMusic>>
 <</link>>
 
 

@@ -9,6 +9,7 @@
 -------------------------------\
   <<if settings.buttons === "Buttons vertical">>\
     <<link "<img src='Textures/Buttons/Achievements.png'>">>
+      <<audio "menuClick" volume 0.6 play>>
       <<script>>
         Dialog.setup("Achievements", "achievements");
         Dialog.wiki(Story.get("Achievements").processText());
@@ -16,6 +17,7 @@
        <</script>>
     <</link>>
     <<link "<img src='Textures/Buttons/Debug.png'>">>
+      <<audio "menuClick" volume 0.6 play>>
       <<script>>
         Dialog.setup("Debug", "debug");
         Dialog.wiki(Story.get("Debug").processText());
@@ -25,6 +27,7 @@
 <<elseif settings.buttons === "Buttons horizontal">>\
 <div class="UIButtons">\
   <<button "Achievements">>
+    <<audio "menuClick" volume 0.6 play>>
     <<script>>
       Dialog.setup("Achievements", "achievements");
       Dialog.wiki(Story.get("Achievements").processText());
@@ -32,6 +35,7 @@
     <</script>>
   <</button>>
   <<button "Debug">>	
+    <<audio "menuClick" volume 0.6 play>>
     <<script>>
       Dialog.setup("Debug", "debug");
       Dialog.wiki(Story.get("Debug").processText());
@@ -42,6 +46,7 @@
   <<elseif settings.buttons === "Buttons vertical text">>\
   <div class="left">\
     <<link "<img src='Textures/Buttons/Achievements.png'>">> 
+      <<audio "menuClick" volume 0.6 play>>
       <<script>>
         Dialog.setup("Achievements", "achievements");
         Dialog.wiki(Story.get("Achievements").processText());
@@ -49,6 +54,7 @@
        <</script>>
     <</link>> Achievements
     <<link "<img src='Textures/Buttons/Debug.png'>">> 
+      <<audio "menuClick" volume 0.6 play>>
       <<script>>
         Dialog.setup("Debug", "debug");
         Dialog.wiki(Story.get("Debug").processText());
@@ -94,6 +100,7 @@
 -------------------------------\
 <<if settings.buttons === "Buttons vertical">>\
   <<link "<img src='Textures/Buttons/Inventory.png'>">>
+    <<audio "menuClick" volume 0.6 play>>
   <<script>>
   Dialog.setup("Inventory", "inv");
   Dialog.wiki(Story.get("Inventory").processText());
@@ -101,6 +108,7 @@
   <</script>>
   <</link>>
   <<link "<img src='Textures/Buttons/Stats.png'>">>
+    <<audio "menuClick" volume 0.6 play>>
   <<script>>
   Dialog.setup("Stats", "stats");
   Dialog.wiki(Story.get("Stats").processText());
@@ -108,6 +116,7 @@
   <</script>>
   <</link>>
   <<link "<img src='Textures/Buttons/Social.png'>">>
+    <<audio "menuClick" volume 0.6 play>>
   <<script>>
   Dialog.setup("Social", "social");
   Dialog.wiki(Story.get("Social").processText());
@@ -115,14 +124,16 @@
   <</script>>
   <</link>>
   <<link "<img src='Textures/Buttons/Achievements.png'>">>
-  <<script>>
+    <<audio "menuClick" volume 0.6 play>>
+    <<script>>
   Dialog.setup("Achievements", "achievements");
   Dialog.wiki(Story.get("Achievements").processText());
   Dialog.open();
   <</script>>
   <</link>>
   <<link "<img src='Textures/Buttons/Debug.png'>">>
-  <<script>>
+    <<audio "menuClick" volume 0.6 play>>
+    <<script>>
   Dialog.setup("Debug", "debug");
   Dialog.wiki(Story.get("Debug").processText());
   Dialog.open();
@@ -138,6 +149,7 @@
 <<elseif settings.buttons === "Buttons vertical text">>\
 <div class="left">\
   <<link "<img src='Textures/Buttons/Inventory.png'>">>
+    <<audio "menuClick" volume 0.6 play>>
   <<script>>
   Dialog.setup("Inventory", "inv");
   Dialog.wiki(Story.get("Inventory").processText());
@@ -145,6 +157,7 @@
   <</script>>
   <</link>> Inventory
   <<link "<img src='Textures/Buttons/Stats.png'>">>
+    <<audio "menuClick" volume 0.6 play>>
   <<script>>
   Dialog.setup("Stats", "stats");
   Dialog.wiki(Story.get("Stats").processText());
@@ -152,6 +165,7 @@
   <</script>>
   <</link>> Stats
   <<link "<img src='Textures/Buttons/Social.png'>">>
+    <<audio "menuClick" volume 0.6 play>>
   <<script>>
   Dialog.setup("Social", "social");
   Dialog.wiki(Story.get("Social").processText());
@@ -159,6 +173,7 @@
   <</script>>
   <</link>> Social
   <<link "<img src='Textures/Buttons/Achievements.png'>">>
+    <<audio "menuClick" volume 0.6 play>>
   <<script>>
   Dialog.setup("Achievements", "achievements");
   Dialog.wiki(Story.get("Achievements").processText());
@@ -166,6 +181,7 @@
   <</script>>
   <</link>> Achievements
   <<link "<img src='Textures/Buttons/Debug.png'>">>
+    <<audio "menuClick" volume 0.6 play>>
   <<script>>
   Dialog.setup("Debug", "debug");
   Dialog.wiki(Story.get("Debug").processText());
@@ -174,6 +190,7 @@
   <</link>> Debug
 <<if $eventStart is true>>\
   <<link "<img src='Textures/Buttons/Logout.png'>">>
+    <<audio "menuClick" volume 0.6 play>>
   	<<set $lastVisitedPassageLog to passage()>>
     <<set $location to "start">>
     <<goto "Start the game">> Logout
@@ -183,6 +200,7 @@
 <<elseif settings.buttons === "Buttons text">>\
   <div class="UIButtons">\
   <<button "Inventory">>
+    <<audio "menuClick" volume 0.6 play>>
   <<script>>
   Dialog.setup("Inventory", "inv");
   Dialog.wiki(Story.get("Inventory").processText());
@@ -190,6 +208,7 @@
   <</script>>
   <</button>>
   <<button "Stats">>
+    <<audio "menuClick" volume 0.6 play>>
   <<script>>
   Dialog.setup("Stats", "stats");
   Dialog.wiki(Story.get("Stats").processText());
@@ -197,6 +216,7 @@
   <</script>>
   <</button>>
   <<button "Social">>
+    <<audio "menuClick" volume 0.6 play>>
   <<script>>
   Dialog.setup("Social", "social");
   Dialog.wiki(Story.get("Social").processText());
@@ -204,6 +224,7 @@
   <</script>>
   <</button>>
   <<button "Achievements">>
+    <<audio "menuClick" volume 0.6 play>>
   <<script>>
   Dialog.setup("Achievements", "achievements");
   Dialog.wiki(Story.get("Achievements").processText());
@@ -211,6 +232,7 @@
   <</script>>
 <</button>>
 <<button "Debug">>	
+  <<audio "menuClick" volume 0.6 play>>
   <<script>>
     Dialog.setup("Debug", "debug");
     Dialog.wiki(Story.get("Debug").processText());
@@ -219,6 +241,7 @@
 <</button>>
   <<if $eventStart is true>>\
    <<button "Logout">>	
+      <<audio "menuClick" volume 0.6 play>>
   	  <<set $lastVisitedPassageLog to passage()>>
       <<set $location to "start">>
       <<goto "Start the game">>
@@ -227,36 +250,42 @@
   </div>\
    <<elseif settings.buttons === "Buttons horizontal">>\
   <<link "<img src='Textures/Buttons/Inventory.png'>">>
+    <<audio "menuClick" volume 0.6 play>>
   <<script>>
   Dialog.setup("Inventory", "inv");
   Dialog.wiki(Story.get("Inventory").processText());
   Dialog.open();
   <</script>>
   <</link>><<link "<img src='Textures/Buttons/Stats.png'>">>
+  <<audio "menuClick" volume 0.6 play>>
   <<script>>
   Dialog.setup("Stats", "stats");
   Dialog.wiki(Story.get("Stats").processText());
   Dialog.open();
   <</script>>
   <</link>><<link "<img src='Textures/Buttons/Social.png'>">>
+  <<audio "menuClick" volume 0.6 play>>
   <<script>>
   Dialog.setup("Social", "social");
   Dialog.wiki(Story.get("Social").processText());
   Dialog.open();
   <</script>>
   <</link>><<link "<img src='Textures/Buttons/Achievements.png'>">>
+  <<audio "menuClick" volume 0.6 play>>
   <<script>>
   Dialog.setup("Achievements", "achievements");
   Dialog.wiki(Story.get("Achievements").processText());
   Dialog.open();
   <</script>>
   <</link>><<link "<img src='Textures/Buttons/Debug.png'>">>
+  <<audio "menuClick" volume 0.6 play>>
   <<script>>
   Dialog.setup("Debug", "debug");
   Dialog.wiki(Story.get("Debug").processText());
   Dialog.open();
   <</script>>
 <</link>><<if $eventStart is true>>\<<link "<img src='Textures/Buttons/Logout.png'>">>
+  <<audio "menuClick" volume 0.6 play>>
   	<<set $lastVisitedPassageLog to passage()>>
     <<set $location to "start">>
     <<goto "Start the game">>

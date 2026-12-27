@@ -73,6 +73,7 @@ Speaking XP: <<= $SpeakingXP.toFixed(0)>>/<<= $SpeakingMaxXP.toFixed(0)>></cente
 -------------------------------
 \<div class="UIButtons">\
 <<button "Stats">>
+<<audio "menuClick" volume 0.6 play>>
 <<script>>
 Dialog.setup("Stats", "stats");
 Dialog.wiki(Story.get("Stats").processText());
@@ -80,6 +81,7 @@ Dialog.open();
 <</script>>
 <</button>>
 <<button "Traits">>
+<<audio "menuClick" volume 0.6 play>>
 <<script>>
 Dialog.setup("Traits", "traits");
 Dialog.wiki(Story.get("TraitsUI").processText());
@@ -87,6 +89,7 @@ Dialog.open();
 <</script>>
 <</button>>
 <<button "Skills">>
+<<audio "menuClick" volume 0.6 play>>
 <<script>>
 Dialog.setup("skills", "Skills");
 Dialog.wiki(Story.get("Skills").processText());

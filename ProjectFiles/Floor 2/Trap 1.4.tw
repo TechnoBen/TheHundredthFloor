@@ -5,6 +5,7 @@ You killed a oni.
 <<link [[Continue|Combat remake]]>>
 <<set $lastVisitedPassage to "Trap 1.5">>
 <<mob traponi>>
+<<combatMusic>>
 <</link>>
 
 

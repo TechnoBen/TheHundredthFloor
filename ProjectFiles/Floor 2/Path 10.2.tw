@@ -17,6 +17,7 @@ You started going down the path. There seems to be snow that reaches your kneeca
 <<link [[Go to Asterias house|Asteria house outside]]>>
 <<dateadd '5m'>>
 <<set $curFatigue += 5>>
+<<houseMusic>>
 <</link>>
 <</if>>
 

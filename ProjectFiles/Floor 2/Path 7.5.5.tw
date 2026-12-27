@@ -6,6 +6,7 @@ You are standing infront of the floor dungeon. Its a huge mountain that reaches 
 <<dateadd '4m'>>
 <<set $curFatigue += 3>>
 <<set $location to "cave1">>
+<<dungeonMusic>>
 <</link>>
 2. <<link [[Go back|Path 7.5.4]]>>
 	<<dateadd '15m'>>

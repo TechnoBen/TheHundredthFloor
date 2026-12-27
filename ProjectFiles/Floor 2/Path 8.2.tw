@@ -23,6 +23,7 @@ You can:
 Locations:
 1. <<link [[Exit the small establishment|Path 8.1]]>>
 <<dateadd '15m'>>
+<<travelMusic>>
 <<set $location to "snowy1">>
 <<set $curFatigue += 15>>
 <</link>>

@@ -9,11 +9,14 @@ You can:
         <<mob wolf1>>
         <<mob wolf1>>
 		<<mob wolf2>>
+        <<combatMusic>>
     <<elseif _mobAmount lte 45>>
     	<<mob wolf2>>
         <<mob wolf1>>
+        <<combatMusic>>
     <<elseif _mobAmount lte 100>>
     	<<mob wolf1>>
+        <<combatMusic>>
     <</if>>
 	<<dateadd '35m'>> 
 	<<set $curFatigue += 15>>

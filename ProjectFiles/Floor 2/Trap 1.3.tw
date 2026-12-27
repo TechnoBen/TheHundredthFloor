@@ -5,6 +5,7 @@ You killed one of the onis... Another one comes and the other one just watches.
 <<link [[Continue|Combat remake]]>>
 <<set $lastVisitedPassage to "Trap 1.4">>
 <<mob traponi>>
+<<combatMusic>>
 <</link>>
 
 

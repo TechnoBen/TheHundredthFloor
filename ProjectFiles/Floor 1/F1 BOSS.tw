@@ -11,6 +11,7 @@ You can:
 <<set $floorBossBattle to true>>
 <<set $lastVisitedPassage to "F1 BOSS">>
 <<mob deathlord>>
+<<bossMusic>>
 <</link>>
 <<elseif $f1bosskilled == true>>
 You have already killed the floor boss... You can't kill it twice.
@@ -26,6 +27,7 @@ You need to kill the First floor boss to proceed to floor 2.
 <<if $secretboss1 lte 25>>
 <<dateadd '2h'>>
 <<set $curFatigue += 250>>
+<<travelMusic>>
 <<goto "Floor 2 staircase">>
 <<else>>
 <<dateadd '1h'>>

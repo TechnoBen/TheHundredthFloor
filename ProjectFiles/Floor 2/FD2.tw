@@ -14,6 +14,7 @@ Directions:
 	<<dateadd '4m'>>
 	<<set $curFatigue += 3>>
     <<set $location to "snowy1">>
+	<<travelMusic>>
 <</link>>
 
 

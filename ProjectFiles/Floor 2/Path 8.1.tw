@@ -5,6 +5,7 @@ You walk down to path. The snow has gotten to your chest. Forward you can see a 
 1. <<link [[Enter the small establishment|Path 8.2]]>>
 <<dateadd '15m'>>
 <<set $curFatigue += 15>>
+<<townMusic>>
 <</link>>
 2. <<link [[Go back|Path 8]]>>
 <<dateadd '15m'>>

@@ -9,7 +9,7 @@ You open your menu and clicked on the [SOCIAL] tab. After that you scrolled thro
 You and your sister left the town going to the plains.
 
 <<link [[Next|Plains]]>>
-<<dateadd '10m'>> <<set $partyON to true>> <<set $lastVisitedPassage to "Plains">> <<set $location to "plains">> <<run $partyMembers.push("RadiantRose")>>
+<<dateadd '10m'>> <<set $partyON to true>> <<set $lastVisitedPassage to "Plains">> <<set $location to "plains">> <<run $partyMembers.push("RadiantRose")>> <<travelMusic>>
 <</link>>
 
 

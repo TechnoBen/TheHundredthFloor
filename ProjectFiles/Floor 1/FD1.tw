@@ -11,6 +11,6 @@ Directions:
     <<set $lastVisitedPassage to "FD 1.1">>
     <<F1Dungeon>>
 <</link>>
-<<link [[Go back...|Path 5.3]]>> <<set $location to "plains">> <</link>>
+<<link [[Go back...|Path 5.3]]>> <<travelMusic>> <<set $location to "plains">> <</link>>
 
 

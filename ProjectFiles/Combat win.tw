@@ -163,7 +163,9 @@ Items: <<= $combat_drops>>
     	<<set $turns to 1>>
         <<run $combat_log.push('<span class="turnCount">--| TURN ' + $turns + ' |--</span>')>>
     <</if>>
+
+    <<audio ":playing" fadeoverto 2 0>>
+    <<audio $song volume 0.3 loop fadeoverto 3 1 time $songTime>>
+
     <<goto $lastVisitedPassage>>
 <</link>>
-
-

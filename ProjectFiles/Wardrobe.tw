@@ -333,7 +333,7 @@ Back:
 
 <<for _i, _item range $inventory>>
     <<capture _i>>
-        <<if _item.tags.includes($invFilters) or _isNone >>
+        <<if _item.tags.includesAny($invFilters) or _isNone >>
             <<hovertip _item.description>><<= $inventory[_i].name>><</hovertip>>
             <<if _item.count>>(_item.count)<</if>> |
 

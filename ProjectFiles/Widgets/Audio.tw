@@ -1,0 +1,137 @@
+:: Audio [widget] {"position":"2750,850"}
+
+<<widget "combatMusic">>
+    <<set $mobdiff to $mobs.length>>
+    <<audio ":playing" fadeoverto 2 0>>
+	<<timed 2s>>
+      <<audio ":playing" stop>>
+   	<</timed>>
+	<<set $songTime to SimpleAudio.tracks.get($song).time()>>
+<<if $mobdiff > $partyMembers.length + 2>>
+	<<set $randomSong to kitsuneRNG(1, 5)>>
+    <<if $randomSong == 1>>	
+    	<<audio "fightExtreme1" volume 0.3 loop fadeoverto 3 1>>
+   	<<elseif $randomSong == 2>>	
+    	<<audio "fightExtreme2" volume 0.3 loop fadeoverto 3 1>>
+   	<<elseif $randomSong == 3>>	
+    	<<audio "fightExtreme3" volume 0.3 loop fadeoverto 3 1>>
+    <<elseif $randomSong == 4>>	
+    	<<audio "fightExtreme4" volume 0.3 loop fadeoverto 3 1>>
+    <<elseif $randomSong == 5>>	
+    	<<audio "fightExtreme5" volume 0.3 loop fadeoverto 3 1>>
+	<</if>>
+<<else>>
+	<<set $randomSong to kitsuneRNG(1, 5)>>
+    <<if $randomSong == 1>>	
+    	<<audio "fightRelax1" volume 0.3 loop fadeoverto 3 1>>
+   	<<elseif $randomSong == 2>>	
+    	<<audio "fightRelax2" volume 0.3 loop fadeoverto 3 1>>
+   	<<elseif $randomSong == 3>>	
+    	<<audio "fightRelax3" volume 0.3 loop fadeoverto 3 1>>
+    <<elseif $randomSong == 4>>	
+    	<<audio "fightRelax4" volume 0.3 loop fadeoverto 3 1>>
+    <<elseif $randomSong == 5>>	
+    	<<audio "fightRelax5" volume 0.3 loop fadeoverto 3 1>>
+	<</if>>
+<</if>>
+<</widget>>
+
+<<widget "townMusic">>
+<<audio ":playing" fadeoverto 2 0>>
+<<timed 2s>>
+      <<audio ":playing" stop>>
+<</timed>>
+<<set $randomSong to kitsuneRNG(1, 5)>>
+<<set $song to "town" + $randomSong>>
+    <<if $randomSong == 1>>	
+    	<<audio "town1" volume 0.3 loop fadeoverto 3 1>>
+   	<<elseif $randomSong == 2>>	
+    	<<audio "town2" volume 0.3 loop fadeoverto 3 1>>
+   	<<elseif $randomSong == 3>>	
+    	<<audio "town3" volume 0.3 loop fadeoverto 3 1>>
+    <<elseif $randomSong == 4>>	
+    	<<audio "town4" volume 0.3 loop fadeoverto 3 1>>
+    <<elseif $randomSong == 5>>	
+    	<<audio "town5" volume 0.3 loop fadeoverto 3 1>>
+	<</if>>
+<</widget>>
+
+<<widget "bossMusic">>
+<<audio ":playing" fadeoverto 2 0>>
+<<timed 2s>>
+      <<audio ":playing" stop>>
+<</timed>>
+<<set $randomSong to kitsuneRNG(1, 5)>>
+<<set $song to "boss" + $randomSong>>
+    <<if $randomSong == 1>>	
+    	<<audio "boss1" volume 0.3 loop fadeoverto 3 1>>
+   	<<elseif $randomSong == 2>>	
+    	<<audio "boss2" volume 0.3 loop fadeoverto 3 1>>
+   	<<elseif $randomSong == 3>>	
+    	<<audio "boss3" volume 0.3 loop fadeoverto 3 1>>
+    <<elseif $randomSong == 4>>	
+    	<<audio "boss4" volume 0.3 loop fadeoverto 3 1>>
+    <<elseif $randomSong == 5>>	
+    	<<audio "boss5" volume 0.3 loop fadeoverto 3 1>>
+	<</if>>
+<</widget>>
+
+<<widget "travelMusic">>
+<<audio ":playing" fadeoverto 2 0>>
+<<timed 2s>>
+      <<audio ":playing" stop>>
+<</timed>>
+<<set $randomSong to kitsuneRNG(1, 5)>>
+<<set $song to "travel" + $randomSong>>
+    <<if $randomSong == 1>>	
+    	<<audio "travel1" volume 0.3 loop fadeoverto 3 1>>
+   	<<elseif $randomSong == 2>>	
+    	<<audio "travel2" volume 0.3 loop fadeoverto 3 1>>
+   	<<elseif $randomSong == 3>>	
+    	<<audio "travel3" volume 0.3 loop fadeoverto 3 1>>
+    <<elseif $randomSong == 4>>	
+    	<<audio "travel4" volume 0.3 loop fadeoverto 3 1>>
+    <<elseif $randomSong == 5>>	
+    	<<audio "travel5" volume 0.3 loop fadeoverto 3 1>>
+	<</if>>
+<</widget>>
+
+<<widget "houseMusic">>
+<<audio ":playing" fadeoverto 2 0>>
+<<timed 2s>>
+      <<audio ":playing" stop>>
+<</timed>>
+<<set $randomSong to kitsuneRNG(1, 5)>>
+<<set $song to "house" + $randomSong>>
+    <<if $randomSong == 1>>	
+    	<<audio "house1" volume 0.3 loop fadeoverto 3 1>>
+   	<<elseif $randomSong == 2>>	
+    	<<audio "house2" volume 0.3 loop fadeoverto 3 1>>
+   	<<elseif $randomSong == 3>>	
+    	<<audio "house3" volume 0.3 loop fadeoverto 3 1>>
+    <<elseif $randomSong == 4>>	
+    	<<audio "house4" volume 0.3 loop fadeoverto 3 1>>
+    <<elseif $randomSong == 5>>	
+    	<<audio "house5" volume 0.3 loop fadeoverto 3 1>>
+	<</if>>
+<</widget>>
+
+<<widget "dungeonMusic">>
+<<audio ":playing" fadeoverto 2 0>>
+<<timed 2s>>
+      <<audio ":playing" stop>>
+<</timed>>
+<<set $randomSong to kitsuneRNG(1, 5)>>
+<<set $song to "dungeon" + $randomSong>>
+    <<if $randomSong == 1>>	
+    	<<audio "dungeon1" volume 0.3 loop fadeoverto 3 1>>
+   	<<elseif $randomSong == 2>>	
+    	<<audio "dungeon2" volume 0.3 loop fadeoverto 3 1>>
+   	<<elseif $randomSong == 3>>	
+    	<<audio "dungeon3" volume 0.3 loop fadeoverto 3 1>>
+    <<elseif $randomSong == 4>>	
+    	<<audio "dungeon4" volume 0.3 loop fadeoverto 3 1>>
+    <<elseif $randomSong == 5>>	
+    	<<audio "dungeon5" volume 0.3 loop fadeoverto 3 1>>
+	<</if>>
+<</widget>>

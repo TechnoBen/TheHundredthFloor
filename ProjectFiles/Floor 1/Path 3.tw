@@ -16,6 +16,6 @@ Directions:
 <<Plains1>>
 <</link>>
 2. <<link [[Go backward|Path 2]]>> <<dateadd '30m'>> <<set $curFatigue += 25>> <</link>>
-<<if $time >= setup.datesystems.default.dateToTime("20d 1mo 2023y 18h")>>\3. <<link [[Check out the tree|Tree 1]]>> <<dateadd '2m'>> <</link>> <</if>>
+<<if $time >= setup.datesystems.default.dateToTime("20d 1mo 2023y 18h")>>\3. <<link [[Check out the tree|Tree 1]]>> <<dateadd '2m'>> <<houseMusic>> <</link>> <</if>>
 
 

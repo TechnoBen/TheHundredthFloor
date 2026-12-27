@@ -1570,7 +1570,7 @@
     id: "starterSword",
     tags: ["weapon", "sword"],
     passives: [""],
-    description: ["A badly made weapon out of wood and iron. The wood is splinty. Swinging it is enough to get splints into your hand. It's heavier than a normal should be too. Whoever made it couldn't have given less of a fuck for comfort.<br>?s + $inventory[_i].weaponSlashDMG<br>?p + $inventory[_i].weaponPierceDMG"],
+    description: ["A badly made weapon out of wood and iron. The wood is splinty. Swinging it is enough to get splints into your hand. It's heavier than a normal sword should be too. Whoever made it couldn't have given less of a fuck for comfort.<br>?s + $inventory[_i].weaponSlashDMG<br>?p + $inventory[_i].weaponPierceDMG"],
     sprite: "Textures/Weapons/Starter sword.png",
     moveset: "Sword",
     weaponSlashDMG: 1,
@@ -1753,6 +1753,44 @@
     buying: 15
   }
 }>>
+
+<<cacheaudio "menuTheme" "Audio/Menu/Main theme.mp3">>
+<<cacheaudio "menuClick" "Audio/Menu/Menu click.mp3">>
+<<cacheaudio "fightRelax1" "Audio/Combat/Relax fight 1.mp3">>
+<<cacheaudio "fightRelax2" "Audio/Combat/Relax fight 2.mp3">>
+<<cacheaudio "fightRelax3" "Audio/Combat/Relax fight 3.mp3">>
+<<cacheaudio "fightRelax4" "Audio/Combat/Relax fight 4.mp3">>
+<<cacheaudio "fightRelax5" "Audio/Combat/Relax fight 5.mp3">>
+<<cacheaudio "fightExtreme1" "Audio/Combat/Extreme fight 1.mp3">>
+<<cacheaudio "fightExtreme2" "Audio/Combat/Extreme fight 2.mp3">>
+<<cacheaudio "fightExtreme3" "Audio/Combat/Extreme fight 3.mp3">>
+<<cacheaudio "fightExtreme4" "Audio/Combat/Extreme fight 4.mp3">>
+<<cacheaudio "fightExtreme5" "Audio/Combat/Extreme fight 5.mp3">>
+<<cacheaudio "boss1" "Audio/Bosses/Boss 1.mp3">>
+<<cacheaudio "boss2" "Audio/Bosses/Boss 2.mp3">>
+<<cacheaudio "boss3" "Audio/Bosses/Boss 3.mp3">>
+<<cacheaudio "boss4" "Audio/Bosses/Boss 4.mp3">>
+<<cacheaudio "boss5" "Audio/Bosses/Boss 5.mp3">>
+<<cacheaudio "town1" "Audio/Town/Town 1.mp3">>
+<<cacheaudio "town2" "Audio/Town/Town 2.mp3">>
+<<cacheaudio "town3" "Audio/Town/Town 3.mp3">>
+<<cacheaudio "town4" "Audio/Town/Town 4.mp3">>
+<<cacheaudio "town5" "Audio/Town/Town 5.mp3">>
+<<cacheaudio "cabin1" "Audio/Town/House 1.mp3">>
+<<cacheaudio "cabin2" "Audio/Town/House 2.mp3">>
+<<cacheaudio "cabin3" "Audio/Town/House 3.mp3">>
+<<cacheaudio "cabin4" "Audio/Town/House 4.mp3">>
+<<cacheaudio "cabin5" "Audio/Town/House 5.mp3">>
+<<cacheaudio "travel1" "Audio/Travel/Travel 1.mp3">>
+<<cacheaudio "travel2" "Audio/Travel/Travel 2.mp3">>
+<<cacheaudio "travel3" "Audio/Travel/Travel 3.mp3">>
+<<cacheaudio "travel4" "Audio/Travel/Travel 4.mp3">>
+<<cacheaudio "travel5" "Audio/Travel/Travel 5.mp3">>
+<<cacheaudio "dungeon1" "Audio/Dungeon/Dungeon 1.mp3">>
+<<cacheaudio "dungeon2" "Audio/Dungeon/Dungeon 2.mp3">>
+<<cacheaudio "dungeon3" "Audio/Dungeon/Dungeon 3.mp3">>
+<<cacheaudio "dungeon4" "Audio/Dungeon/Dungeon 4.mp3">>
+<<cacheaudio "dungeon5" "Audio/Dungeon/Dungeon 5.mp3">>
 
 <<set $killedSWK to 0>>
 <<set $killedWW to 0>>
@@ -2363,5 +2401,3 @@ hopeful: {
 <<set $combatCol to 0>>
 <<set $combatXP to 0>>
 <<set $turns to 1>>
-
-

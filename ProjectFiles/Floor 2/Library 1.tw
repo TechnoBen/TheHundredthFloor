@@ -46,6 +46,7 @@ UI.alert("You dont have enough col!");
 Directions:
 1. <<link [[Go back|Go up the path]]>>
 	<<dateadd '30m'>>
+	<<travelMusic>>
 <</link>>
 2.<<nobr>><<if $tppadTHREE == false>>
 <<link [[Teleportation pad|Tp pad 3 purchase]]>>

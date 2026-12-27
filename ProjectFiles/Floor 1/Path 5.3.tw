@@ -16,6 +16,7 @@ Locations:
 <<dateadd '2m'>>
 <<set $location to "dungeon">>
 <<set $curFatigue += 25>>
+<<dungeonMusic>>
 <</link>>
 2. <<link [[Small camp]]>> <<dateadd '2m'>> <</link>>
 

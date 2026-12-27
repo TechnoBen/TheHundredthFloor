@@ -6,7 +6,7 @@
 "Now we will go kill some boars so we can get our level higer." you say. She nods and you guys head to the plains
 
 <<link [[Next|Plains]]>>
-<<dateadd '10m'>> <<set $partyON to true>> <<set $lastVisitedPassage to "Plains">> <<set $location to "plains">> <<run $partyMembers.push("RadiantRose")>>
+<<dateadd '10m'>> <<set $partyON to true>> <<set $lastVisitedPassage to "Plains">> <<set $location to "plains">> <<run $partyMembers.push("RadiantRose")>> <<travelMusic>>
 <</link>>
 
 

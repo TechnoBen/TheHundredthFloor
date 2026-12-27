@@ -4,6 +4,7 @@ You enter the room to see a single skeleton standing in the middle of it. It's w
 <<link [[Fight it.|Combat remake]]>>
 <<set $lastVisitedPassage to "Dungeon1.4">>
 <<mob skulltron>>
+<<combatMusic>>
 <</link>>
 
 

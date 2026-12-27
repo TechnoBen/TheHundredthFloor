@@ -12,7 +12,7 @@ Locations:
 
 Directions:
 1. <<link [[Walk forward|Oakheart centre]]>> <<dateadd '2m'>> <</link>>
-2. <<link [[Go back|Path5]]>> <<dateadd '2m'>> <<set $location to "plains">> <</link>>
+2. <<link [[Go back|Path5]]>> <<travelMusic>> <<dateadd '2m'>> <<set $location to "plains">> <<travelMusic>> <</link>>
 
 
 

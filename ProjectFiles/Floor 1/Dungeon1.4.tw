@@ -12,6 +12,7 @@ You open the chest to see 165 Coins, 2 healing potions<<if $lootchance lte 35>>,
 	<<set $hpPOT1 += 1>>
 <</if>>
 <<set $crystalFragments += 6>>
+<<travelMusic>>
 <</link>>
 
 

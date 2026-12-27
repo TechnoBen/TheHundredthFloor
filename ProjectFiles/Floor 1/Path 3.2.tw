@@ -46,11 +46,14 @@ You can:
             <<mob rabbit>>
             <<mob rabbit>>
             <<mob plantMonster>>
+            <<combatMusic>>
         <<elseif _mobAmount lte 30>>
             <<mob rabbit>>
             <<mob rabbit>>
+            <<combatMusic>>
         <<elseif _mobAmount lte 100>>
             <<mob rabbit>>
+            <<combatMusic>>
         <</if>>
 <</link>>
 <<link [[Look for mushrooms|Path 3.2]]>>

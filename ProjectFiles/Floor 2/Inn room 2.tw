@@ -6,13 +6,14 @@ There's a wardrobe right next to it.
 You can:
 1. <<link [[Sleep|Sleep 2]]>> <<set $lastVisitedPassage1 to "Inn room 2">> <</link>>
 2. <<link [[Open the wardrobe|Wardrobe]]>> <<set $lastVisitedPassage1 to "Inn room 2">> <</link>>
-3. <<link [[Open the stats menu|Stat points]]>> <<set $lastVisitedPassage1 to "Inn room 2">> <</link>>
+3. <<link [[Open the stats menu|Stat points]]>> <<set $lastVisitedPassage1 to "Inn room 2">> <<audio "menuClick" volume 0.6 play>> <</link>>
 4. <<link [[Read a book|Book 2]]>>
 <<set $lastVisitedPassage1 to "Inn room 2">>
 <<set $curFatigue += 12>>
 <<dateadd '30m'>>
 <<dateadd '1h'>>
 <</link>>
-5. [[Go out of your room|Inn room purchase 2]]
-
+5. <<link [[Go out of your room|Inn room purchase 2]]>>
+<<townMusic>>
+<</link>>
 

@@ -1,34 +1,82 @@
 :: Changelogs and game information [NoSave no-fainting-or-hunger] {"position":"700,400","size":"100,100"}
-[[Games story]]
-[[Hall of fame]]
+<<link [[Games story]]>>
+	<<audio "menuClick" volume 0.7 play>>
+<</link>>
+<<link [[Hall of fame]]>>
+	<<audio "menuClick" volume 0.7 play>>
+<</link>>
 
 Alpha version:
-Version: [[0.0.1]]
-Version: [[0.0.2]]
-Version: [[0.0.3]]
-Version: [[0.0.4]]
+Version: <<link [[0.0.1]]>>
+	<<audio "menuClick" volume 0.7 play>>
+<</link>>
+Version: <<link [[0.0.2]]>>
+	<<audio "menuClick" volume 0.7 play>>
+<</link>>
+Version: <<link [[0.0.3]]>>
+	<<audio "menuClick" volume 0.7 play>>
+<</link>>
+Version: <<link [[0.0.4]]>>
+	<<audio "menuClick" volume 0.7 play>>
+<</link>>
 
 Beta versioins:
-Version: [[0.1.0]]
-Version: [[0.1.1]]
-Version: [[0.1.2]]
-Version: [[0.1.3]]
-Version: [[0.1.4]]
-Version: [[0.1.5]]
-Version: [[0.1.6]]
-Version: [[0.1.7]]
-Version: [[0.1.8]]
-Version: [[0.1.9]]
-Version: [[0.1.10]]
-Version: [[0.1.11]]
-Version: [[0.1.12]]
-Version: [[0.1.13]]
-Version: [[0.1.14]]
-Version: [[0.1.15]]
-Version: [[0.1.16]]
+Version: <<link [[0.1.0]]>>
+	<<audio "menuClick" volume 0.7 play>>
+<</link>>
+Version: <<link [[0.1.1]]>>
+	<<audio "menuClick" volume 0.7 play>>
+<</link>>
+Version: <<link [[0.1.2]]>>
+	<<audio "menuClick" volume 0.7 play>>
+<</link>>
+Version: <<link [[0.1.3]]>>
+	<<audio "menuClick" volume 0.7 play>>
+<</link>>
+Version: <<link [[0.1.4]]>>
+	<<audio "menuClick" volume 0.7 play>>
+<</link>>
+Version: <<link [[0.1.5]]>>
+	<<audio "menuClick" volume 0.7 play>>
+<</link>>
+Version: <<link [[0.1.6]]>>
+	<<audio "menuClick" volume 0.7 play>>
+<</link>>
+Version: <<link [[0.1.7]]>>
+	<<audio "menuClick" volume 0.7 play>>
+<</link>>
+Version: <<link [[0.1.8]]>>
+	<<audio "menuClick" volume 0.7 play>>
+<</link>>
+Version: <<link [[0.1.9]]>>
+	<<audio "menuClick" volume 0.7 play>>
+<</link>>
+Version: <<link [[0.1.10]]>>
+	<<audio "menuClick" volume 0.7 play>>
+<</link>>
+Version: <<link [[0.1.11]]>>
+	<<audio "menuClick" volume 0.7 play>>
+<</link>>
+Version: <<link [[0.1.12]]>>
+	<<audio "menuClick" volume 0.7 play>>
+<</link>>
+Version: <<link [[0.1.13]]>>
+	<<audio "menuClick" volume 0.7 play>>
+<</link>>
+Version: <<link [[0.1.14]]>>
+	<<audio "menuClick" volume 0.7 play>>
+<</link>>
+Version: <<link [[0.1.15]]>>
+	<<audio "menuClick" volume 0.7 play>>
+<</link>>
+Version: <<link [[0.1.16]]>>
+	<<audio "menuClick" volume 0.7 play>>
+<</link>>
 
 Full releases:
 
-[[Back|Start]]
+<<link [[Back|Start]]>>
+	<<audio "menuClick" volume 0.7 play>>
+<</link>>
 
 

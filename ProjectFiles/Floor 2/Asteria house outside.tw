@@ -20,6 +20,7 @@ You can:
 4. <<link [[Go back|Path 10.2]]>>
 	<<dateadd '5m'>>
 	<<set $curFatigue += 5>>
+	<<travelMusic>>
 <</link>>
 
 

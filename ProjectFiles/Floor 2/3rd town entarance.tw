@@ -24,6 +24,7 @@ Directions:
 <<dateadd '5m'>>
 <</link>>
 2. <<link [[Go outside the town|Path 10.3]]>>
+<<travelMusic>>
 <<dateadd '2m'>> <<set $location to "snowy1">>
 <<set $lastVisitedPassage to "Path 10.3">>
 <</link>>

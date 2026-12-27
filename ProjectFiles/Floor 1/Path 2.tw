@@ -17,19 +17,19 @@ You can:
             <<mob boar1>>
             <<mob boar1>>
             <<mob boar1>>
-            <<goto "Combat remake">>
+            <<combatMusic>>
         <<elseif _mobAmount lte 15 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
             <<mob boar1>>
             <<mob boar1>>
             <<mob boar1>>
-            <<goto "Combat remake">>
+            <<combatMusic>>
         <<elseif _mobAmount lte 30 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
             <<mob boar1>>
             <<mob boar1>>
-            <<goto "Combat remake">>
+            <<combatMusic>>
         <<elseif _mobAmount lte 100 && $beingFollowedPK <= 0 && $beingFollowedSC <= 0>>
             <<mob boar1>>
-            <<goto "Combat remake">>
+            <<combatMusic>>
         <</if>>
 <<dateadd '10m'>>
 <<set $curFatigue += 10>>

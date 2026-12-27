@@ -5,12 +5,13 @@ You entered the cave. Its pretty dark and you can't see well.
 <<dateadd '15m'>>
 <<set $curFatigue += 15>>
     <<set $lastVisitedPassage to "Cave 1.2">>
-<<F2Cave>>
+<<F2Cave>>>>
 <</link>>
 2. <<link [[Go back|Path 7.6]]>>
 <<dateadd '15m'>>
 <<set $curFatigue += 15>>
 <<set $location to "snowy1">>
+<<travelMusic>>
 <</link>>
 
 

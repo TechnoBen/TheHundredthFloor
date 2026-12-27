@@ -2,6 +2,7 @@
 <center>Achievements points: $achvPoints
 <div class="UIButtons">\
 <<button "Easy">>
+    <<audio "menuClick" volume 0.6 play>>
 <<script>>
 Dialog.setup("Easy achievements", "easy");
 Dialog.wiki(Story.get("easy achv").processText());
@@ -9,6 +10,7 @@ Dialog.open();
 <</script>>
 <</button>>
 <<button "Medium">>
+    <<audio "menuClick" volume 0.6 play>>
 <<script>>
 Dialog.setup("Medium achievements", "med");
 Dialog.wiki(Story.get("med achv").processText());
@@ -16,6 +18,7 @@ Dialog.open();
 <</script>>
 <</button>>
 <<button " Hard ">>
+    <<audio "menuClick" volume 0.6 play>>
 <<script>>
 Dialog.setup("Hard achievements", "hard");
 Dialog.wiki(Story.get("hard achv").processText());
@@ -23,6 +26,7 @@ Dialog.open();
 <</script>>
 <</button>>
 <<button "Secret">>
+    <<audio "menuClick" volume 0.6 play>>
 <<script>>
 Dialog.setup("Secret achievements", "secret");
 Dialog.wiki(Story.get("secret achv").processText());

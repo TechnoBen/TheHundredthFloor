@@ -1,4 +1,4 @@
-:: Asteria forest {"position":"3475,1400","size":"100,100"}
+:: Asteria forest {"position":"3400,1400"}
 <<set _asteriaRNGTxt to kitsuneRNG(1, 100)>><<if _asteriaRNGTxt lte 33>>\
 You walk up to Asteria. She is crouching down, looking at some mushroom she just picked.
 "Hello, Asteria." you say, she turns back to you, smiling.
