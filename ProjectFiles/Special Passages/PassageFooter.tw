@@ -456,6 +456,13 @@
     <</if>>
 <</if>>
 
+<<if $player.stats.rightArmHP <= 1>>
+  <<set $CurFear += (0.5 - ($FearPercentBuff*0.5/100) + ($FearPercentDebuff*0.5/100))>>
+<</if>>
+<<if $player.stats.leftArmHP <= 1>>
+  <<set $CurFear += (0.5 - ($FearPercentBuff*0.5/100) + ($FearPercentDebuff*0.5/100))>>
+<</if>>
+
 <<if $CurHP <= (10*$MaxHP)/100>>
 	<<set $CurFear += (1 - ($FearPercentBuff*1/100) + ($FearPercentDebuff*1/100))>>
 <</if>>

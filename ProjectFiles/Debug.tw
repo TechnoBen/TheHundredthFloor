@@ -4,11 +4,9 @@ Did Ben not figure out how to make a new feature work for old save files because
 Well you can fix it in here! :)
 
 General fixes:
-<<link "Set weapon damage to 0">>
-	<<set $weaponSlashDMG to 0>>
-	<<set $weaponPierceDMG to 0>>
-	<<set $weaponBluntDMG to 0>>
-	<<set $weaponMagicDMG to 0>>
+<<link "Right arm hp 0">>
+	<<set $player.stats.rightArmHP to 0>>
+  <<set $player.stats.leftArmHP to 0>>
 <</link>>
 <<link "Set armor defence to 0">>
 	<<set $armorSlashDEF to 0>>

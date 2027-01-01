@@ -1,4 +1,7 @@
 :: lose [no-party-time-loss no-fainting-or-hunger] {"position":"400,2075","size":"100,100"}
+<<audio ":playing" stop>>
+<<audio "deathSfxPlayer" volume 0.6>>\
+<<audio "deathTheme" volume 0.3 loop fadeoverto 3 1>>\
 <center><img src = "Textures/You are dead.png" width="100%"/>
 You can't really undo this. You can go back to your last save. If you want to.
 
@@ -7,5 +10,3 @@ You can't really undo this. You can go back to your last save. If you want to.
 		Engine.restart();
 	<</script>>
 <</button>></span></center>
-
-

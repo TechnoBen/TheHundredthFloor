@@ -57,37 +57,35 @@ Game mode:
     <<set _pantsChoice = _pantsChoice.random()>>
     
 <<if $favColor is "Blue">>
-    <<set $shirt1 to true>> 
-    <<set $isShirtOn = "Blue shirt">>
+    <<set $player.shirt to clone(setup.clothes.starterShirt)>>
+    <<set $player.shirt.color to "a color">>
     <<set $barkColor === 159990>>
 <<elseif $favColor is "Red">>
-    <<set $shirt2 to true>> 
-    <<set $isShirtOn = "Red shirt">>
+    <<set $player.shirt to clone(setup.clothes.starterShirt)>>
+    <<set $player.shirt.color to "a color">>
     <<set $barkColor === 991515>>
 <<elseif $favColor is "Green">>
-    <<set $shirt3 to true>> 
-    <<set $isShirtOn = "Green shirt">>
+    <<set $player.shirt to clone(setup.clothes.starterShirt)>>
+    <<set $player.shirt.color to "a color">>
     <<set $barkColor to 579957>>
 <<elseif $favColor is "Pink">>
-    <<set $shirt4 to true>> 
-    <<set $isShirtOn = "Pink shirt">>
+    <<set $player.shirt to clone(setup.clothes.starterShirt)>>
+    <<set $player.shirt.color to "a color">>
     <<set $barkColor === 991599>>
 <<elseif $favColor is "White">>
-    <<set $shirt5 to true>> 
-    <<set $isShirtOn = "White shirt">>
+    <<set $player.shirt to clone(setup.clothes.starterShirt)>>
+    <<set $player.shirt.color to "a color">>
     <<set $barkColor === 159990>>
 <<elseif $favColor is "Black">>
-    <<set $shirt6 to true>> 
-    <<set $isShirtOn = "Black shirt">>
+    <<set $player.shirt to clone(setup.clothes.starterShirt)>>
+    <<set $player.shirt.color to "a color">>
     <<set $barkColor === 262626>>
 <</if>>
 
 <<if _pantsChoice is "Pants">>
-    <<set $pants1 to true>>
-	<<set $isPantsOn to "Starter pants">>
+    <<set $player.boots to clone(setup.clothes.jeans)>>
 <<elseif _pantsChoice is "Skirt">>
-    <<set $skirt1 to true>>
-    <<set $isPantsOn to "Starter skirt">>
+    <<set $player.boots to clone(setup.clothes.skirt)>>
 <</if>>
 <<if _gamemode is "Boss rush">>
 	<<goto "Boss rush start">>
@@ -148,32 +146,37 @@ Game mode:
 
 <</link>>
 <<link [[Finish]]>>
-	<<set $boots1 to true>>
-	<<set $isBootsOn = "Starter boots">>
-	<<set $NPCs.ShadowScythe.Affection = 0>>
-	<<set $NPCs.RadiantRose.Affection = 0>>
-	<<set $NPCs.CrimsonSentinel.Affection = 0>>
-	<<set $curStamina to $maxStamina>>
-	<<set $weaponDMG to 0>>
+<<set $player.boots to clone(setup.clothes.oldBoots)>>
 <<if $favColor is "Blue">>
-    <<set $shirt1 to true>> <<set $isShirtOn = "Blue shirt">>
+    <<set $player.shirt to clone(setup.clothes.starterShirt)>>
+    <<set $player.shirt.color to "a color">>
+    <<set $barkColor === 159990>>
 <<elseif $favColor is "Red">>
-    <<set $shirt2 to true>> <<set $isShirtOn = "Red shirt">>
+    <<set $player.shirt to clone(setup.clothes.starterShirt)>>
+    <<set $player.shirt.color to "a color">>
+    <<set $barkColor === 991515>>
 <<elseif $favColor is "Green">>
-    <<set $shirt3 to true>> <<set $isShirtOn = "Green shirt">>
+    <<set $player.shirt to clone(setup.clothes.starterShirt)>>
+    <<set $player.shirt.color to "a color">>
+    <<set $barkColor to 579957>>
 <<elseif $favColor is "Pink">>
-    <<set $shirt4 to true>> <<set $isShirtOn = "Pink shirt">>
+    <<set $player.shirt to clone(setup.clothes.starterShirt)>>
+    <<set $player.shirt.color to "a color">>
+    <<set $barkColor === 991599>>
 <<elseif $favColor is "White">>
-    <<set $shirt5 to true>> <<set $isShirtOn = "White shirt">>
+    <<set $player.shirt to clone(setup.clothes.starterShirt)>>
+    <<set $player.shirt.color to "a color">>
+    <<set $barkColor === 159990>>
 <<elseif $favColor is "Black">>
-    <<set $shirt6 to true>> <<set $isShirtOn = "Black shirt">>
+    <<set $player.shirt to clone(setup.clothes.starterShirt)>>
+    <<set $player.shirt.color to "a color">>
+    <<set $barkColor === 262626>>
 <</if>>
+
 <<if _pantsChoice is "Pants">>
-    <<set $pants1 to true>>
-	<<set $isPantsOn to "Starter pants">>
+    <<set $player.pants to clone(setup.clothes.jeans)>>
 <<elseif _pantsChoice is "Skirt">>
-    <<set $skirt1 to true>>
-    <<set $isPantsOn to "Starter skirt">>
+    <<set $player.pants to clone(setup.clothes.skirt)>>
 <</if>>
 <<if _gamemode is "Boss rush">>
 	<<goto "Boss rush start">>

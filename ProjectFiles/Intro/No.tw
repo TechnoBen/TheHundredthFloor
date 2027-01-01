@@ -2,18 +2,66 @@
 You decide to wait at the title screen
 
 <<link [[The countdown ends]]>>
+<<set $player.backRightSheath = {
+  "name": "Starter sword sheath",
+  "id": "starterSheath",
+  "tags": [
+    "sheath",
+    "back light sheath"
+  ],
+  "passives": [
+    ""
+  ],
+  "description": [
+    "A sheath for your back. You can have a sword on it.<br>Weapon equipped: $inventory[_i].weaponSlot1.name <br>?stm1 - $inventory[_i].staminaLoss ?onuse + $inventory[_i].flowGainCount ?flow count?onuse + $inventory[_i].flowGainPotency ?flow"
+  ],
+  "spriteL": "Textures/Weapons/Sheaths/Starter sheath l.png",
+  "spriteR": "Textures/Weapons/Sheaths/Starter sheath r.png",
+  "flowGainPotency": 5,
+  "flowGainCount": 1,
+  "staminaLoss": 20,
+  "weaponSlot1": {
+    "name": "Starter sword",
+    "id": "starterSword",
+    "tags": [
+      "weapon",
+      "sword"
+    ],
+    "passives": [
+      ""
+    ],
+    "description": [
+      "A badly made weapon out of wood and iron. The wood is splinty. Swinging it is enough to get splints into your hand. It's heavier than a normal sword should be too. Whoever made it couldn't have given less of a fuck for comfort.<br>?s + $inventory[_i].weaponSlashDMG<br>?p + $inventory[_i].weaponPierceDMG"
+    ],
+    "sprite": "Textures/Weapons/Starter sword.png",
+    "spriteSheathedLBack": "Textures/Weapons/Sheathed swords/Starter sword back left.png",
+    "spriteSheathedRBack": "Textures/Weapons/Sheathed swords/Starter sword back right.png",
+    "spriteSheathLHips": "Textures/Weapons/Sheathed swords/Starter sword hip left.png",
+    "spriteSheathRHips": "Textures/Weapons/Sheathed swords/Starter sword hip right.png",
+    "moveset": "Sword",
+    "weaponSlashDMG": 1,
+    "weaponPierceDMG": 0.25,
+    "weaponBluntDMG": 0,
+    "weaponMagicDMG": 0,
+    "bleedCountDealt": 2,
+    "bleedPotencyDealt": 1,
+    "tier": 0,
+    "upgradeCost": 1000,
+    "purchaseCost": 0,
+    "sellingCost": 1
+  }
+}>>
+<<set $maxStamina -= 20>>
+<<set $player.chestplate = clone(setup.armors.starterChestplate)>>
+<<set $armorSlashDEF += $player.chestplate.armorSlashDEF>>
+                            <<set $armorPierceDEF += $player.chestplate.armorPierceDEF>>
+                            <<set $armorBluntDEF += $player.chestplate.armorBluntDEF>>
+                            <<set $armorMagicDEF += $player.chestplate.armorMagicDEF>>
+                            <<set $bleedDef += $player.chestplate.bleedDef>>
+                            <<set $maxStamina -= $player.chestplate.staminaLoss>> 
+
 <<set $NPCs.RadiantRose.Affection  += 1>>
-<<set $breastPlate to true>>
-<<set $isChestplateOn to "Starter breastplate">>
-<<set $starterSword to true>>
-<<set $isWeaponOn to "Starter sword">>
 <<dateadd '3m'>>
-<<set $weaponSlashDMG += 1>>
-<<set $weaponPierceDMG += 0.25>>
-<<set $bleedCountDealt to 1.25>>
-<<set $bleedPotencyDealt to 0.43>>
-<<set $armorBluntDEF += 1>>
-<<set $armorPierceDEF += 1>>
 <<set $location to "town">>
 <<set $weaponType to "Short sword">>
 <<audio "menuClick" volume 0.6 play>>

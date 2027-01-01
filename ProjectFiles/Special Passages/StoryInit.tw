@@ -1563,8 +1563,31 @@
     Dead: false
   }
 }>>
-
+<<set $invFilters to ["None"]>>
 <<set setup.weapons = {
+  none: {
+    name: "None",
+    id: "none",
+    tags: ["", ""],
+    passives: [""],
+    description: [""],
+    sprite: "",
+    spriteSheathedLBack: "",
+    spriteSheathedRBack: "",
+    spriteSheathLHips: "",
+    spriteSheathRHips: "",
+    moveset: "None",
+    weaponSlashDMG: 0,
+    weaponPierceDMG: 0,
+    weaponBluntDMG: 1,
+    weaponMagicDMG: 0,
+    bleedCountDealt: 0,
+    bleedPotencyDealt: 0,
+    tier: 0,
+    upgradeCost: 0,
+    purchaseCost: 0,
+    sellingCost: 0
+  },
   starterSword: {
     name: "Starter sword",
     id: "starterSword",
@@ -1572,13 +1595,21 @@
     passives: [""],
     description: ["A badly made weapon out of wood and iron. The wood is splinty. Swinging it is enough to get splints into your hand. It's heavier than a normal sword should be too. Whoever made it couldn't have given less of a fuck for comfort.<br>?s + $inventory[_i].weaponSlashDMG<br>?p + $inventory[_i].weaponPierceDMG"],
     sprite: "Textures/Weapons/Starter sword.png",
+    spriteSheathedLBack: "Textures/Weapons/Sheathed swords/Starter sword back left.png",
+    spriteSheathedRBack: "Textures/Weapons/Sheathed swords/Starter sword back right.png",
+    spriteSheathLHips: "Textures/Weapons/Sheathed swords/Starter sword hip left.png",
+    spriteSheathRHips: "Textures/Weapons/Sheathed swords/Starter sword hip right.png",
     moveset: "Sword",
     weaponSlashDMG: 1,
     weaponPierceDMG: 0.25,
     weaponBluntDMG: 0,
     weaponMagicDMG: 0,
     bleedCountDealt: 2,
-    bleedPotencyDealt: 1
+    bleedPotencyDealt: 1,
+    tier: 0,
+    upgradeCost: 1000,
+    purchaseCost: 0,
+    sellingCost: 1
   },
   copperSword: {
     name: "Copper sword",
@@ -1587,13 +1618,21 @@
     passives: [""],
     description: ["A lightweight weapon made out of copper.<br>?s + $inventory[_i].weaponSlashDMG<br>?p + $inventory[_i].weaponPierceDMG"],
     sprite: "Textures/Weapons/Copper sword.png",
+    spriteSheathedLBack: "Textures/Weapons/Sheathed swords/Copper sword back left.png",
+    spriteSheathedRBack: "Textures/Weapons/Sheathed swords/Copper sword back right.png",
+    spriteSheathLHips: "Textures/Weapons/Sheathed swords/Copper sword hip left.png",
+    spriteSheathRHips: "Textures/Weapons/Sheathed swords/Copper sword hip right.png",
     moveset: "Sword",
     weaponSlashDMG: 2,
     weaponPierceDMG: 0.5,
     weaponBluntDMG: 0,
     weaponMagicDMG: 0,
     bleedCountDealt: 2,
-    bleedPotencyDealt: 1
+    bleedPotencyDealt: 1,
+    tier: 0,
+    upgradeCost: 1000,
+    purchaseCost: 0,
+    sellingCost: 1
   },
   copperRapier: {
     name: "Copper rapier",
@@ -1602,13 +1641,19 @@
     passives: [""],
     description: ["A lightweight weapon made out of copper.<br>?p + $inventory[_i].weaponPierceDMG"],
     sprite: "Textures/Weapons/Copper rapier.png",
+    spriteSheathLHips: "Textures/Weapons/Sheathed swords/Copper rapier left.png",
+    spriteSheathRHips: "Textures/Weapons/Sheathed swords/Copper rapier right.png",
     moveset: "Rapier",
     weaponSlashDMG: 0,
     weaponPierceDMG: 1,
     weaponBluntDMG: 0,
     weaponMagicDMG: 0,
     bleedCountDealt: 0.75,
-    bleedPotencyDealt: 0.25
+    bleedPotencyDealt: 0.25,
+    tier: 0,
+    upgradeCost: 1000,
+    purchaseCost: 0,
+    sellingCost: 1
   },
   copperHeavySword: {
     name: "Copper heavy sword",
@@ -1617,13 +1662,19 @@
     passives: [""],
     description: ["A heavy weapon made out of copper.<br>?p + $inventory[_i].weaponPierceDMG"],
     sprite: "Textures/Weapons/Copper heavy.png",
+    spriteSheathedLBack: "",
+    spriteSheathedRBack: "Textures/Weapons/Sheathed swords/Copper heavy right.png",
     moveset: "Heavy sword",
     weaponSlashDMG: 0,
     weaponPierceDMG: 1,
     weaponBluntDMG: 0,
     weaponMagicDMG: 0,
     bleedCountDealt: 0.75,
-    bleedPotencyDealt: 0.25
+    bleedPotencyDealt: 0.25,
+    tier: 0,
+    upgradeCost: 1000,
+    purchaseCost: 0,
+    sellingCost: 1
   },
   copperMace: {
     name: "Copper mace",
@@ -1632,13 +1683,19 @@
     passives: [""],
     description: ["A heavy weapon made out of copper.<br>?b + $inventory[_i].weaponBluntDMG"],
     sprite: "Textures/Weapons/Copper mace.png",
+    spriteSheathLHips: "Textures/Weapons/Sheathed swords/Copper mace left.png",
+    spriteSheathRHips: "Textures/Weapons/Sheathed swords/Copper mace right.png",
     moveset: "Mace",
     weaponSlashDMG: 0,
     weaponPierceDMG: 1,
     weaponBluntDMG: 0,
     weaponMagicDMG: 0,
     bleedCountDealt: 0.75,
-    bleedPotencyDealt: 0.25
+    bleedPotencyDealt: 0.25,
+    tier: 0,
+    upgradeCost: 1000,
+    purchaseCost: 0,
+    sellingCost: 1
   },
   copperDagger: {
     name: "Copper dagger",
@@ -1647,13 +1704,286 @@
     passives: [""],
     description: ["A small, lightweight weapon made out of copper.<br>?p + $inventory[_i].weaponPierceDMG"],
     sprite: "Textures/Weapons/Copper dagger.png",
+    spriteSheathedLBack: "",
+    spriteSheathedRBack: "Textures/Weapons/Sheathed swords/Copper dagger right.png",
     moveset: "Dagger",
     weaponSlashDMG: 0,
     weaponPierceDMG: 1,
     weaponBluntDMG: 0,
     weaponMagicDMG: 0,
     bleedCountDealt: 0.75,
-    bleedPotencyDealt: 0.25
+    bleedPotencyDealt: 0.25,
+    tier: 0,
+    upgradeCost: 1000,
+    purchaseCost: 0,
+    sellingCost: 1
+  },
+  copperKatana: {
+    name: "Copper katana",
+    id: "copperKatana",
+    tags: ["weapon", "unique weapons"],
+    passives: [""],
+    description: ["A long, lightweight weapon made out of copper.<br>?p + $inventory[_i].weaponSlashDMG<br>?s + $inventory[_i].weaponPierceDMG"],
+    sprite: "Textures/Weapons/Copper katana.png",
+    moveset: "Rapier",
+    weaponSlashDMG: 6,
+    weaponPierceDMG: 3.2,
+    weaponBluntDMG: 0,
+    weaponMagicDMG: 0,
+    bleedCountDealt: 3.2,
+    bleedPotencyDealt: 1,
+    tier: 0,
+    upgradeCost: 10000,
+    purchaseCost: 5000,
+    sellingCost: 4000,
+  },
+  copperShield: {
+    name: "Copper shield",
+    id: "copperShield",
+    tags: ["weapon", "shield"],
+    passives: [""],
+    description: ["A shield made out of copper.<br>?b + $inventory[_i].weaponBluntDMG"],
+    sprite: "Textures/Weapons/Copper shield.png",
+    moveset: "Shield",
+    weaponSlashDMG: 0,
+    weaponPierceDMG: 0,
+    weaponBluntDMG: 1,
+    weaponMagicDMG: 0,
+    bleedCountDealt: 0,
+    bleedPotencyDealt: 0,
+    tier: 0,
+    upgradeCost: 1000,
+    purchaseCost: 0,
+    sellingCost: 1
+  },
+  copperSwordCrystal: {
+    name: "Copper sword with crystal fragments",
+    id: "copperSwordCrystal",
+    tags: ["weapon", "sword"],
+    passives: [""],
+    description: ["A copper sword infused with crystal fragments.<br>?s + $inventory[_i].weaponSlashDMG<br>?p + $inventory[_i].weaponPierceDMG"],
+    sprite: "Textures/Weapons/Copper sword crystal.png",
+    moveset: "Sword",
+    weaponSlashDMG: 5,
+    weaponPierceDMG: 1.75,
+    weaponBluntDMG: 0,
+    weaponMagicDMG: 0,
+    bleedCountDealt: 2,
+    bleedPotencyDealt: 1,
+    tier: 0,
+    upgradeCost: 2500,
+    purchaseCost: 0,
+    sellingCost: 1
+  },
+  copperHeavySwordCrystal: {
+    name: "Copper heavy sword with crystal fragments",
+    id: "copperHeavySwordCrystal",
+    tags: ["weapon", "heavy sword"],
+    passives: [""],
+    description: ["A heavy sword infused with crystal fragments.<br>?s + $inventory[_i].weaponSlashDMG<br>?b + $inventory[_i].weaponBluntDMG"],
+    sprite: "Textures/Weapons/Copper heavy sword crystal.png",
+    moveset: "Sword",
+    weaponSlashDMG: 10,
+    weaponPierceDMG: 0,
+    weaponBluntDMG: 6.72,
+    weaponMagicDMG: 0,
+    bleedCountDealt: 4,
+    bleedPotencyDealt: 2,
+    tier: 0,
+    upgradeCost: 3250,
+    purchaseCost: 0,
+    sellingCost: 1
+  },
+  copperShieldCrystal: {
+    name: "Copper shield with crystal fragments",
+    id: "copperShieldCrystal",
+    tags: ["weapon", "shield"],
+    passives: [""],
+    description: ["A copper shield infused with crystal fragments.<br>?b + $inventory[_i].weaponBluntDMG"],
+    sprite: "Textures/Weapons/Copper shield crystal.png",
+    moveset: "Shield",
+    weaponSlashDMG: 0,
+    weaponPierceDMG: 0,
+    weaponBluntDMG: 2.25,
+    weaponMagicDMG: 0,
+    bleedCountDealt: 0,
+    bleedPotencyDealt: 0,
+    tier: 0,
+    upgradeCost: 2500,
+    purchaseCost: 0,
+    sellingCost: 1
+  },
+  copperRapierCrystal: {
+    name: "Copper rapier with crystal fragments",
+    id: "copperRapierCrystal",
+    tags: ["weapon", "rapier"],
+    passives: [""],
+    description: ["A rapier infused with crystal fragments.<br>?p + $inventory[_i].weaponPierceDMG"],
+    sprite: "Textures/Weapons/Copper rapier crystal.png",
+    moveset: "Dagger",
+    weaponSlashDMG: 0,
+    weaponPierceDMG: 3,
+    weaponBluntDMG: 0,
+    weaponMagicDMG: 0,
+    bleedCountDealt: 0.75,
+    bleedPotencyDealt: 0.25,
+    tier: 0,
+    upgradeCost: 1000,
+    purchaseCost: 0,
+    sellingCost: 1
+  },
+  copperGauntletsCrystal: {
+    name: "Copper gauntlets with crystal fragments",
+    id: "copperGauntletsCrystal",
+    tags: ["weapon", "gauntlets"],
+    passives: [""],
+    description: ["Copper gauntlets infused with crystal fragments.<br>?b + $inventory[_i].weaponBluntDMG"],
+    sprite: "Textures/Weapons/Copper gauntlets crystal.png",
+    moveset: "Gauntlets",
+    weaponSlashDMG: 0,
+    weaponPierceDMG: 0,
+    weaponBluntDMG: 3.75,
+    weaponMagicDMG: 0,
+    bleedCountDealt: 0,
+    bleedPotencyDealt: 0,
+    tier: 0,
+    upgradeCost: 1000,
+    purchaseCost: 0,
+    sellingCost: 1
+  },
+  copperMaceCrystal: {
+    name: "Copper mace with crystal fragments",
+    id: "copperMaceCrystal",
+    tags: ["weapon", "mace"],
+    passives: [""],
+    description: ["A copper mace infused with crystal fragments.<br>?b + $inventory[_i].weaponBluntDMG"],
+    sprite: "Textures/Weapons/Copper mace crystal.png",
+    moveset: "Mace",
+    weaponSlashDMG: 0,
+    weaponPierceDMG: 0,
+    weaponBluntDMG: 5,
+    weaponMagicDMG: 0,
+    bleedCountDealt: 0,
+    bleedPotencyDealt: 0,
+    tier: 0,
+    upgradeCost: 1000,
+    purchaseCost: 0,
+    sellingCost: 1
+  },
+  
+  copperDaggerCrystal: {
+    name: "Copper dagger with crystal fragments",
+    id: "copperDaggerCrystal",
+    tags: ["weapon", "dagger"],
+    passives: [""],
+    description: ["A small, lightweight weapon made out of copper.<br>?p + $inventory[_i].weaponPierceDMG"],
+    sprite: "Textures/Weapons/Copper dagger crystal.png",
+    moveset: "Dagger",
+    weaponSlashDMG: 0,
+    weaponPierceDMG: 2.75,
+    weaponBluntDMG: 0,
+    weaponMagicDMG: 0,
+    bleedCountDealt: 1.25,
+    bleedPotencyDealt: 3,
+    tier: 0,
+    upgradeCost: 1000,
+    purchaseCost: 0,
+    sellingCost: 1
+  },
+  boneSword: {
+    name: "Bone sword",
+    id: "boneSword",
+    tags: ["weapon", "sword"],
+    passives: [""],
+    description: ["A sword made out of bones. It is surprisingly sharp.<br>?s + $inventory[_i].weaponSlashDMG<br>?p + $inventory[_i].weaponPierceDMG"],
+    sprite: "Textures/Weapons/Bone sword.png",
+    moveset: "Sword",
+    weaponSlashDMG: 8,
+    weaponPierceDMG: 3.56,
+    weaponBluntDMG: 0,
+    weaponMagicDMG: 0,
+    bleedCountDealt: 2,
+    bleedPotencyDealt: 1,
+    tier: 0,
+    upgradeCost: 1000,
+    purchaseCost: 0,
+    sellingCost: 1
+  },
+  boneShield: {
+    name: "Bone shield",
+    id: "boneShield",
+    tags: ["weapon", "shield"],
+    passives: [""],
+    description: ["A shield made out of bones..<br>?b + $inventory[_i].weaponBluntDMG"],
+    sprite: "Textures/Weapons/Bone shield.png",
+    moveset: "Shield",
+    weaponSlashDMG: 0,
+    weaponPierceDMG: 0,
+    weaponBluntDMG: 3.45,
+    weaponMagicDMG: 0,
+    bleedCountDealt: 0,
+    bleedPotencyDealt: 0,
+    tier: 0,
+    upgradeCost: 1000,
+    purchaseCost: 0,
+    sellingCost: 1
+  },
+  boneRapier: {
+    name: "Bone rapier",
+    id: "boneRapier",
+    tags: ["weapon", "rapier"],
+    passives: [""],
+    description: ["A bone rapier. It's sharp and durable...<br>?p + $inventory[_i].weaponPierceDMG"],
+    sprite: "Textures/Weapons/Bone rapier.png",
+    moveset: "Rapier",
+    weaponSlashDMG: 0,
+    weaponPierceDMG: 5,
+    weaponBluntDMG: 0,
+    weaponMagicDMG: 0,
+    bleedCountDealt: 0.75,
+    bleedPotencyDealt: 0.25,
+    tier: 0,
+    upgradeCost: 1000,
+    purchaseCost: 0,
+    sellingCost: 1
+  },
+  boneHeavySword: {
+    name: "Bone heavy sword",
+    id: "boneHeavySword",
+    tags: ["weapon", "heavysword"],
+    passives: [""],
+    description: ["A giant chunk of a bone. Tapping on it, you hear that its not hollow but it is very chipped off.<br>?s + $inventory[_i].weaponSlashDMG<br?b + $inventory[_i].weaponBluntDMG"],
+    sprite: "Textures/Weapons/Bone heavysword.png",
+    moveset: "Heavy sword",
+    weaponSlashDMG: 15,
+    weaponPierceDMG: 0,
+    weaponBluntDMG: 7,
+    weaponMagicDMG: 0,
+    bleedCountDealt: 4,
+    bleedPotencyDealt: 2,
+    tier: 0,
+    upgradeCost: 1000,
+    purchaseCost: 0,
+    sellingCost: 1
+  },
+  ironSword: {
+    name: "Iron sword",
+    id: "ironSword",
+    tags: ["weapon", "sword"],
+    passives: [""],
+    description: ["Sword made out of iron. There is not anything interesting about it.<br>?s + $inventory[_i].weaponSlashDMG<br>?p + $inventory[_i].weaponPierceDMG"],
+    sprite: "Textures/Weapons/Iron sword.png",
+    moveset: "Iron sword",
+    weaponSlashDMG: 6,
+    weaponPierceDMG: 2.25,
+    weaponBluntDMG: 0,
+    weaponMagicDMG: 0,
+    bleedCountDealt: 2,
+    bleedPotencyDealt: 1,
+    tier: 0,
+    upgradeCost: 1000,
+    purchaseCost: 0,
+    sellingCost: 1
   }
 }>>
 
@@ -1671,7 +2001,67 @@
     armorSlashDEF: 1.8,
     armorPierceDEF: 0.8,
     armorBluntDEF: 1.5,
-    armorMagicDEF: 0
+    armorMagicDEF: 0,
+    bleedDef: 0,
+    staminaLoss: 0,
+    tier: 0,
+    upgradeCost: 1000,
+    purchaseCost: 0,
+    sellingCost: 1
+  },
+  starterSheath: {
+    name: "Starter sword sheath",
+    id: "starterSheath",
+    tags: ["sheath", "back light sheath"],
+    passives: [""],
+    description: ["A sheath for your back. You can have a sword on it.<br>Weapon equipped: $inventory[_i].weaponSlot1.name <br>?stm1 - $inventory[_i].staminaLoss ?onuse + $inventory[_i].flowGainCount ?flow count?onuse + $inventory[_i].flowGainPotency ?flow"],
+    spriteL: "Textures/Weapons/Sheaths/Starter sheath l.png",
+    spriteR: "Textures/Weapons/Sheaths/Starter sheath r.png",
+    flowGainPotency: 5,
+    flowGainCount: 1,
+    staminaLoss: 20,
+    weaponSlot1: {name: "None"}
+  },
+  starterHipsSheath: {
+    name: "Starter hips sheath",
+    id: "starterHipsSheath",
+    tags: ["sheath", "hips sheath"],
+    passives: [""],
+    description: ["A sheath for your hips. You can have up to 2 maces and 2 lighter weapons on it.<br>Sword 1 equipped: $inventory[_i].weaponSlot1.name <br>Mace 1 equipped: $inventory[_i].weaponSlot2.name <br>Sword 2 equipped: $inventory[_i].weaponSlot3.name <br>Mace 2 equipped: $inventory[_i].weaponSlot4.name <br>?stm1 - $inventory[_i].staminaLoss ?onuse + $inventory[_i].flowGainCount ?flow count?onuse + $inventory[_i].flowGainPotency ?flow"],
+    sprite: "Textures/Weapons/Sheaths/Starter hip sheaths.png",
+    flowGainPotency: 5,
+    flowGainCount: 1,
+    staminaLoss: 80,
+    weaponSlot1: {name: "None"},
+    weaponSlot2: {name: "None"},
+    weaponSlot3: {name: "None"},
+    weaponSlot4: {name: "None"}
+  },
+  starterHeavySheath: {
+    name: "Starter heavy sword sheath",
+    id: "starterHeavySheath",
+    tags: ["sheath", "back heavy sheath"],
+    passives: [""],
+    description: ["A sheath for your back. You can have a heavy sword on it.<br>Weapon equipped: $inventory[_i].weaponSlot1.name <br>?stm1 - $inventory[_i].staminaLoss ?onuse + $inventory[_i].flowGainCount ?flow count?onuse + $inventory[_i].flowGainPotency ?flow"],
+    spriteL: "Textures/Weapons/Sheaths/Starter heavy sheath left.png",
+    spriteR: "Textures/Weapons/Sheaths/Starter heavy sheath.png",
+    flowGainPotency: 5,
+    flowGainCount: 1,
+    staminaLoss: 20,
+    weaponSlot1: {name: "None"}
+  },
+  starterLowerBackSheath: {
+    name: "Starter dagger sheath",
+    id: "starterLowerBackSheath",
+    tags: ["sheath", "lower back sheath"],
+    passives: [""],
+    description: ["A sheath for your lower back. You can have a dagger on it.<br>Weapon equipped: $inventory[_i].weaponSlot1.name <br>?stm1 - $inventory[_i].staminaLoss ?onuse + $inventory[_i].flowGainCount ?flow count?onuse + $inventory[_i].flowGainPotency ?flow"],
+    spriteL: "",
+    spriteR: "",
+    flowGainPotency: 5,
+    flowGainCount: 1,
+    staminaLoss: 20,
+    weaponSlot1: {name: "None"}
   }
 }>>
 
@@ -1684,7 +2074,10 @@
     spriteMale: "Textures/Clothes/Shirts/Shirt body.png",
     spriteFemale: "Textures/Clothes/Shirts/Shirt body female.png",
     spriteLHand: "Textures/Clothes/Shirts/Shirt left hand.png",
-    spriteRHand: "Textures/Clothes/Shirts/Shirt right hand.png"
+    spriteRHand: "Textures/Clothes/Shirts/Shirt right hand.png",
+    color: "",
+    purchaseCost: 0,
+    sellingCost: 1
   },
   openShoulderShirt: {
     name: "Open shoulder shirt",
@@ -1694,7 +2087,10 @@
     spriteMale: "Textures/Clothes/Shirts/Open shoulder body.png",
     spriteFemale: "Textures/Clothes/Shirts/Open shoulder body female 1.png",
     spriteLHand: "Textures/Clothes/Shirts/Shirt left hand.png",
-    spriteRHand: "Textures/Clothes/Shirts/Shirt right hand.png"
+    spriteRHand: "Textures/Clothes/Shirts/Shirt right hand.png",
+    color: "",
+    purchaseCost: 0,
+    sellingCost: 1
   },
   openShoulderShirt1: {
     name: "Open shoulder shirt",
@@ -1704,21 +2100,30 @@
     spriteMale: "Textures/Clothes/Shirts/Open shoulder body.png",
     spriteFemale: "Textures/Clothes/Shirts/Open shoulder body female 2.png",
     spriteLHand: "Textures/Clothes/Shirts/Shirt left hand.png",
-    spriteRHand: "Textures/Clothes/Shirts/Shirt right hand.png"
+    spriteRHand: "Textures/Clothes/Shirts/Shirt right hand.png",
+    color: "",
+    purchaseCost: 0,
+    sellingCost: 1
   },
-  whiteJeans: {
-    name: "White jeans",
-    id: "whiteJeans",
+  jeans: {
+    name: "Jeans",
+    id: "jeans",
     tags: ["clothes", "pants"],
-    description: ["A pair of white jeans."],
-    sprite: "Textures/Clothes/Pants/White jeans.png",
+    description: ["A pair of jeans."],
+    sprite: "Textures/Clothes/Pants/Jeans.png",
+    color: "",
+    purchaseCost: 0,
+    sellingCost: 1
   },
-  graySkirt: {
-    name: "Gray skirt",
-    id: "graySkirt",
+  skirt: {
+    name: "Skirt",
+    id: "skirt",
     tags: ["clothes", "pants", "skirts"],
-    description: ["A gray skirt."],
-    sprite: "Textures/Clothes/Pants/Gray skirt.png",
+    description: ["A skirt."],
+    sprite: "Textures/Clothes/Pants/Skirt.png",
+    color: "",
+    purchaseCost: 0,
+    sellingCost: 1
   },
   oldBoots: {
     name: "Old boots",
@@ -1726,6 +2131,9 @@
     tags: ["clothes", "shoes"],
     description: ["A pair of old boots. You started the game with those.<br>They are not exactly comfortable."],
     sprite: "Textures/Clothes/Boots/Boots.png",
+    color: "",
+    purchaseCost: 0,
+    sellingCost: 1
   }
 }>>
 
@@ -1737,7 +2145,7 @@
     description: ["Leather from a boar."],
     count: 0,
     selling: 2,
-    buying: 3,
+    buying: 3
   },
   boarMeat: {
     name: "Raw boar meat",
@@ -1755,7 +2163,9 @@
 }>>
 
 <<cacheaudio "menuTheme" "Audio/Menu/Main theme.mp3">>
+<<cacheaudio "deathTheme" "Audio/Menu/Death.mp3">>
 <<cacheaudio "menuClick" "Audio/Menu/Menu click.mp3">>
+<<cacheaudio "deathSfxPlayer" "Audio/Menu/Death player.mp3">>
 <<cacheaudio "fightRelax1" "Audio/Combat/Relax fight 1.mp3">>
 <<cacheaudio "fightRelax2" "Audio/Combat/Relax fight 2.mp3">>
 <<cacheaudio "fightRelax3" "Audio/Combat/Relax fight 3.mp3">>
@@ -1776,11 +2186,11 @@
 <<cacheaudio "town3" "Audio/Town/Town 3.mp3">>
 <<cacheaudio "town4" "Audio/Town/Town 4.mp3">>
 <<cacheaudio "town5" "Audio/Town/Town 5.mp3">>
-<<cacheaudio "cabin1" "Audio/Town/House 1.mp3">>
-<<cacheaudio "cabin2" "Audio/Town/House 2.mp3">>
-<<cacheaudio "cabin3" "Audio/Town/House 3.mp3">>
-<<cacheaudio "cabin4" "Audio/Town/House 4.mp3">>
-<<cacheaudio "cabin5" "Audio/Town/House 5.mp3">>
+<<cacheaudio "house1" "Audio/Town/House 1.mp3">>
+<<cacheaudio "house2" "Audio/Town/House 2.mp3">>
+<<cacheaudio "house3" "Audio/Town/House 3.mp3">>
+<<cacheaudio "house4" "Audio/Town/House 4.mp3">>
+<<cacheaudio "house5" "Audio/Town/House 5.mp3">>
 <<cacheaudio "travel1" "Audio/Travel/Travel 1.mp3">>
 <<cacheaudio "travel2" "Audio/Travel/Travel 2.mp3">>
 <<cacheaudio "travel3" "Audio/Travel/Travel 3.mp3">>
@@ -2228,6 +2638,10 @@
 }>>
 
 <<set $player = {
+  stats: {
+    leftArmHP: 100,
+    rightArmHP: 100,
+  },
   body: {spriteMale: "Textures/Body/Body Pale.png", spriteFemale: "Textures/Body/Body Pale female.png", spriteRightArm: "Textures/Body/Right pale arm.png", spriteLeftArm: "Textures/Body/Left pale arm.png"},
   eyes: {sprite: "Textures/Eyes/Dark Red eyes.png"},
   hair: {front: "None", top: "None", back: "None"},
@@ -2260,19 +2674,11 @@
   finger8: "None",
   finger9: "None",
   finger10: "None",
-  hipR: "None",
-  hipL: "None",
-  hipRmace: "None",
-  hipLmace: "None",
-  back1: "None",
-  back2: "None",
-  lowerBack1: "None",
-  lowerBack2: "None",
   hipsSheath: "None",
-  backLeftSheathe: "None",
-  backRightSheathe: "None",
-  lowerBackLeftSheathe: "None",
-  lowerBackRightSheathe: "None"
+  backLeftSheath: "None",
+  backRightSheath: "None",
+  lowerBackLeftSheath: "None",
+  lowerBackRightSheath: "None"
 }>>
 
 <<set $inventory = {
@@ -2401,3 +2807,5 @@ hopeful: {
 <<set $combatCol to 0>>
 <<set $combatXP to 0>>
 <<set $turns to 1>>
+<<set $player.rightHand = clone(setup.weapons.none)>>
+<<set $player.leftHand = clone(setup.weapons.none)>>

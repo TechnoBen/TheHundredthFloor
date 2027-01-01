@@ -8,9 +8,14 @@
       <<set _tag = $player.helmet.id + (_count + 1)>>
     <</for>>
     <<set $inventory[_tag] = $player.helmet>>
+    <<set $armorSlashDEF -= $player.helmet.armorSlashDEF>>
+    <<set $armorPierceDEF -= $player.helmet.armorPierceDEF>>
+    <<set $armorBluntDEF -= $player.helmet.armorBluntDEF>>
+    <<set $armorMagicDEF -= $player.helmet.armorMagicDEF>>
+    <<set $bleedDef -= $player.helmet.bleedDef>>
+    <<set $maxStamina += $player.helmet.staminaLoss>> 
+    <<set $player.helmet = "None">> 
     <<goto "Wardrobe">>
-  <<set $player.helmet = "None">> 
-  <<goto "Wardrobe">>
   <</link>> <</if>> </nobr>
 <nobr>Body: <<if $player.shirt is "None">> Shirt <<else>> <<link "$player.shirt.name">> 
     /* Same code as personality select. I have no idea why or how it works but it does! */
@@ -20,9 +25,8 @@
       <<set _tag = $player.shirt.id + (_count + 1)>>
     <</for>>
     <<set $inventory[_tag] = $player.shirt>>
+    <<set $player.shirt = "None">> 
     <<goto "Wardrobe">>
-  <<set $player.shirt = "None">> 
-  <<goto "Wardrobe">>
   <</link>> <</if>> + <<if $player.chestplate is "None">> Chestplate <<else>> <<link "$player.chestplate.name">> 
     /* Same code as personality select. I have no idea why or how it works but it does! */
     <<set _count = 0>>
@@ -31,9 +35,14 @@
       <<set _tag = $player.chestplate.id + (_count + 1)>>
     <</for>>
     <<set $inventory[_tag] = $player.chestplate>>
+    <<set $armorSlashDEF -= $player.chestplate.armorSlashDEF>>
+    <<set $armorPierceDEF -= $player.chestplate.armorPierceDEF>>
+    <<set $armorBluntDEF -= $player.chestplate.armorBluntDEF>>
+    <<set $armorMagicDEF -= $player.chestplate.armorMagicDEF>>
+    <<set $bleedDef -= $player.chestplate.bleedDef>>
+    <<set $maxStamina += $player.chestplate.staminaLoss>> 
+    <<set $player.chestplate = "None">> 
     <<goto "Wardrobe">>
-  <<set $player.chestplate = "None">> 
-  <<goto "Wardrobe">>
   <</link>> <</if>> + <<if $player.cape is "None">> Cape <<else>> <<link "$player.cape.name">> 
     /* Same code as personality select. I have no idea why or how it works but it does! */
     <<set _count = 0>>
@@ -42,9 +51,8 @@
       <<set _tag = $player.cape.id + (_count + 1)>>
     <</for>>
     <<set $inventory[_tag] = $player.cape>>
+    <<set $player.cape = "None">> 
     <<goto "Wardrobe">>
-  <<set $player.cape = "None">> 
-  <<goto "Wardrobe">>
   <</link>> <</if>> + <<if $player.necklace is "None">> Necklace <<else>> <<link "$player.necklace.name">> 
     /* Same code as personality select. I have no idea why or how it works but it does! */
     <<set _count = 0>>
@@ -53,19 +61,17 @@
       <<set _tag = $player.necklace.id + (_count + 1)>>
     <</for>>
     <<set $inventory[_tag] = $player.necklace>>
-    <<goto "Wardrobe">>
   <<set $player.necklace = "None">> 
   <<goto "Wardrobe">>
-  <</link>> <</if>> + <<if $player.cosmetic is "None">> Cosmetic <<else>> <<link "$player.cosmetic.name">> 
+  <</link>> <</if>> + <<if $player.cosmeticBody is "None">> Cosmetic <<else>> <<link "$player.cosmeticBody.name">> 
     /* Same code as personality select. I have no idea why or how it works but it does! */
     <<set _count = 0>>
-    <<set _tag = $player.cosmetic.id>>
+    <<set _tag = $player.cosmeticBody.id>>
     <<for _count = 0; $inventory[_tag]; _count++>>
-      <<set _tag = $player.cosmetic.id + (_count + 1)>>
+      <<set _tag = $player.cosmeticBody.id + (_count + 1)>>
     <</for>>
-    <<set $inventory[_tag] = $player.cosmetic>>
-    <<goto "Wardrobe">>
-  <<set $player.cosmetic = "None">> 
+    <<set $inventory[_tag] = $player.cosmeticBody>>
+  <<set $player.cosmeticBody = "None">> 
   <<goto "Wardrobe">>
   <</link>> <</if>></nobr>
 <nobr>Legs: <<if $player.pants is "None">> Pants <<else>> <<link "$player.pants.name">> 
@@ -76,9 +82,8 @@
       <<set _tag = $player.pants.id + (_count + 1)>>
     <</for>>
     <<set $inventory[_tag] = $player.pants>>
+    <<set $player.pants = "None">> 
     <<goto "Wardrobe">>
-  <<set $player.pants = "None">> 
-  <<goto "Wardrobe">>
   <</link>> <</if>> + <<if $player.leggings is "None">> Leggings <<else>> <<link "$player.leggings.name">> 
     /* Same code as personality select. I have no idea why or how it works but it does! */
     <<set _count = 0>>
@@ -87,9 +92,14 @@
       <<set _tag = $player.leggings.id + (_count + 1)>>
     <</for>>
     <<set $inventory[_tag] = $player.leggings>>
+    <<set $armorSlashDEF -= $player.leggings.armorSlashDEF>>
+    <<set $armorPierceDEF -= $player.leggings.armorPierceDEF>>
+    <<set $armorBluntDEF -= $player.leggings.armorBluntDEF>>
+    <<set $armorMagicDEF -= $player.leggings.armorMagicDEF>>
+    <<set $bleedDef -= $player.leggings.bleedDef>>
+    <<set $maxStamina += $player.leggings.staminaLoss>> 
+    <<set $player.leggings = "None">> 
     <<goto "Wardrobe">>
-  <<set $player.leggings = "None">> 
-  <<goto "Wardrobe">>
   <</link>> <</if>></nobr>
 <nobr>Feet: <<if $player.boots is "None">> Boots <<else>> <<link "$player.boots.name">> 
     /* Same code as personality select. I have no idea why or how it works but it does! */
@@ -99,9 +109,8 @@
       <<set _tag = $player.boots.id + (_count + 1)>>
     <</for>>
     <<set $inventory[_tag] = $player.boots>>
+    <<set $player.boots = "None">> 
     <<goto "Wardrobe">>
-  <<set $player.boots = "None">> 
-  <<goto "Wardrobe">>
   <</link>> <</if>> + <<if $player.bootsArmor is "None">> Feet armor <<else>> <<link "$player.bootsArmor.name">> 
     /* Same code as personality select. I have no idea why or how it works but it does! */
     <<set _count = 0>>
@@ -110,11 +119,16 @@
       <<set _tag = $player.bootsArmor.id + (_count + 1)>>
     <</for>>
     <<set $inventory[_tag] = $player.bootsArmor>>
+    <<set $armorSlashDEF -= $player.bootsArmor.armorSlashDEF>>
+    <<set $armorPierceDEF -= $player.bootsArmor.armorPierceDEF>>
+    <<set $armorBluntDEF -= $player.bootsArmor.armorBluntDEF>>
+    <<set $armorMagicDEF -= $player.bootsArmor.armorMagicDEF>>
+    <<set $bleedDef -= $player.bootsArmor.bleedDef>>
+    <<set $maxStamina += $player.bootsArmor.staminaLoss>> 
+    <<set $player.bootsArmor = "None">> 
     <<goto "Wardrobe">>
-  <<set $player.bootsArmor = "None">> 
-  <<goto "Wardrobe">>
   <</link>> <</if>> </nobr>
-  <nobr>Right hand:<<if $player.rightHand is "None">> No weapon equipped <<else>> <<link "$player.rightHand.name">> 
+  <nobr>Right hand:<<if $player.rightHand.name is "None">> No weapon equipped <<else>> <<link "$player.rightHand.name">> 
   /* Same code as personality select. I have no idea why or how it works but it does! */
     <<set _count = 0>>
     <<set _tag = $player.rightHand.id>>
@@ -122,12 +136,11 @@
       <<set _tag = $player.rightHand.id + (_count + 1)>>
     <</for>>
     <<set $inventory[_tag] = $player.rightHand>>
-    <<goto "Wardrobe">>
-  <<set $player.rightHand = "None">> 
+    <<set $player.rightHand = clone(setup.weapons.none)>> 
   <<goto "Wardrobe">>
   <</link>><</if>> </nobr>
   Rings: None + None + None + None + None
-<nobr>Left hand:<<if $player.leftHand is "None">> No weapon equipped <<else>> <<link "$player.leftHand.name">> 
+<nobr>Left hand:<<if $player.leftHand.name is "None">> No weapon equipped <<else>> <<link "$player.leftHand.name">> 
     /* Same code as personality select. I have no idea why or how it works but it does! */
     <<set _count = 0>>
     <<set _tag = $player.leftHand.id>>
@@ -135,12 +148,11 @@
       <<set _tag = $player.leftHand.id + (_count + 1)>>
     <</for>>
     <<set $inventory[_tag] = $player.leftHand>>
+    <<set $player.leftHand = clone(setup.weapons.none)>> 
     <<goto "Wardrobe">>
-  <<set $player.leftHand = "None">> 
-  <<goto "Wardrobe">>
   <</link>> <</if>> </nobr>
   Rings: None + None + None + None + None
-  <nobr>Sheathes:<<if $player.hipsSheath is "None">> Hips <<else>> <<link "$player.hipsSheath.name">> 
+  <nobr>Sheaths:<<if $player.hipsSheath is "None">> Hips <<else>> <<link "$player.hipsSheath.name">> 
   /* Same code as personality select. I have no idea why or how it works but it does! */
     <<set _count = 0>>
     <<set _tag = $player.hipsSheath.id>>
@@ -148,54 +160,137 @@
       <<set _tag = $player.hipsSheath.id + (_count + 1)>>
     <</for>>
     <<set $inventory[_tag] = $player.hipsSheath>>
-    <<goto "Wardrobe">>
+    <<set $maxStamina += $player.hipsSheath.staminaLoss>>
   <<set $player.hipsSheath = "None">> 
   <<goto "Wardrobe">>
-  <</link>><</if>> + <<if $player.backRightSheathe is "None">> Back right sheathe <<else>> <<link "$player.backRightSheathe.name">> 
+  <</link>><</if>> + <<if $player.backRightSheath is "None">> Back right sheath <<else>> <<link "$player.backRightSheath.name">> 
   /* Same code as personality select. I have no idea why or how it works but it does! */
     <<set _count = 0>>
-    <<set _tag = $player.backRightSheathe.id>>
+    <<set _tag = $player.backRightSheath.id>>
     <<for _count = 0; $inventory[_tag]; _count++>>
-      <<set _tag = $player.backRightSheathe.id + (_count + 1)>>
+      <<set _tag = $player.backRightSheath.id + (_count + 1)>>
     <</for>>
-    <<set $inventory[_tag] = $player.backRightSheathe>>
-    <<goto "Wardrobe">>
-  <<set $player.backRightSheathe = "None">> 
+    <<set $inventory[_tag] = $player.backRightSheath>>
+    <<set $maxStamina += $player.backRightSheath.staminaLoss>>
+  <<set $player.backRightSheath = "None">> 
   <<goto "Wardrobe">>
-  <</link>><</if>> + <<if $player.backLeftSheathe is "None">> Back left sheathe <<else>> <<link "$player.backLeftSheathe.name">> 
+  <</link>><</if>> + <<if $player.backLeftSheath is "None">> Back left sheath <<else>> <<link "$player.backLeftSheath.name">> 
   /* Same code as personality select. I have no idea why or how it works but it does! */
     <<set _count = 0>>
-    <<set _tag = $player.backLeftSheathe.id>>
+    <<set _tag = $player.backLeftSheath.id>>
     <<for _count = 0; $inventory[_tag]; _count++>>
-      <<set _tag = $player.backLeftSheathe.id + (_count + 1)>>
+      <<set _tag = $player.backLeftSheath.id + (_count + 1)>>
     <</for>>
-    <<set $inventory[_tag] = $player.backLeftSheathe>>
-    <<goto "Wardrobe">>
-  <<set $player.backLeftSheathe = "None">> 
+    <<set $inventory[_tag] = $player.backLeftSheath>>
+    <<set $maxStamina += $player.backLeftSheath.staminaLoss>>
+  <<set $player.backLeftSheath = "None">> 
   <<goto "Wardrobe">>
-  <</link>><</if>> + <<if $player.lowerBackRightSheathe is "None">> Lower back right sheathe <<else>> <<link "$player.lowerBackRightSheathe.name">> 
+  <</link>><</if>> + <<if $player.lowerBackRightSheath is "None">> Lower back right sheath <<else>> <<link "$player.lowerBackRightSheath.name">> 
   /* Same code as personality select. I have no idea why or how it works but it does! */
     <<set _count = 0>>
-    <<set _tag = $player.lowerBackRightSheathe.id>>
+    <<set _tag = $player.lowerBackRightSheath.id>>
     <<for _count = 0; $inventory[_tag]; _count++>>
-      <<set _tag = $player.lowerBackRightSheathe.id + (_count + 1)>>
+      <<set _tag = $player.lowerBackRightSheath.id + (_count + 1)>>
     <</for>>
-    <<set $inventory[_tag] = $player.lowerBackRightSheathe>>
-    <<goto "Wardrobe">>
-  <<set $player.lowerBackRightSheathe = "None">> 
+    <<set $inventory[_tag] = $player.lowerBackRightSheath>>
+    <<set $maxStamina += $player.lowerBackRightSheath.staminaLoss>>
+  <<set $player.lowerBackRightSheath = "None">> 
   <<goto "Wardrobe">>
-  <</link>><</if>> + <<if $player.lowerBackLeftSheathe is "None">> Lower back left sheathe <<else>> <<link "$player.lowerBackLeftSheathe.name">> 
+  <</link>><</if>> + <<if $player.lowerBackLeftSheath is "None">> Lower back left sheath <<else>> <<link "$player.lowerBackLeftSheath.name">> 
   /* Same code as personality select. I have no idea why or how it works but it does! */
     <<set _count = 0>>
-    <<set _tag = $player.lowerBackLeftSheathe.id>>
+    <<set _tag = $player.lowerBackLeftSheath.id>>
     <<for _count = 0; $inventory[_tag]; _count++>>
-      <<set _tag = $player.lowerBackLeftSheathe.id + (_count + 1)>>
+      <<set _tag = $player.lowerBackLeftSheath.id + (_count + 1)>>
     <</for>>
-    <<set $inventory[_tag] = $player.lowerBackLeftSheathe>>
-    <<goto "Wardrobe">>
-  <<set $player.lowerBackLeftSheathe = "None">> 
+    <<set $inventory[_tag] = $player.lowerBackLeftSheath>>
+    <<set $maxStamina += $player.lowerBackLeftSheath.staminaLoss>>
+  <<set $player.lowerBackLeftSheath = "None">> 
   <<goto "Wardrobe">>
-  <</link>><</if>> </nobr>
+  <</link>><</if>> 
+<<if $player.backLeftSheath !== "None" or $player.backRightSheath !== "None">> Back right sheath:<<if !$player.backRightSheath.weaponSlot1 or $player.backRightSheath.weaponSlot1.name === "None">> None <<else>> <<link "$player.backRightSheath.weaponSlot1.name">> 
+  /* Same code as personality select. I have no idea why or how it works but it does! */
+    <<set _count = 0>>
+    <<set _tag = $player.backRightSheath.weaponSlot1.id>>
+    <<for _count = 0; $inventory[_tag]; _count++>>
+      <<set _tag = $player.backRightSheath.weaponSlot1.id + (_count + 1)>>
+    <</for>>
+    <<set $inventory[_tag] = $player.backRightSheath.weaponSlot1>>
+    <<set $player.backRightSheath.weaponSlot1 to {name: "None"} >> 
+    <<goto "Wardrobe">>
+  <</link>><</if>> | left sheath:<<if !$player.backLeftSheath.weaponSlot1 or $player.backLeftSheath.weaponSlot1.name === "None">> None <<else>> <<link "$player.backLeftSheath.weaponSlot1.name">> 
+  /* Same code as personality select. I have no idea why or how it works but it does! */
+    <<set _count = 0>>
+    <<set _tag = $player.backLeftSheath.weaponSlot1.id>>
+    <<for _count = 0; $inventory[_tag]; _count++>>
+      <<set _tag = $player.backLeftSheath.weaponSlot1.id + (_count + 1)>>
+    <</for>>
+    <<set $inventory[_tag] = $player.backLeftSheath.weaponSlot1>>
+    <<set $player.backLeftSheath.weaponSlot1 to {name: "None"}>> 
+    <<goto "Wardrobe">>
+  <</link>><</if>><</if>>
+  <<if $player.lowerBackLeftSheath !== "None" or $player.lowerBackRightSheath !== "None">> Lower back right sheath:<<if !$player.lowerBackRightSheath.weaponSlot1 or $player.lowerBackRightSheath.weaponSlot1.name === "None">> None <<else>> <<link "$player.lowerBackRightSheath.weaponSlot1.name">> 
+  /* Same code as personality select. I have no idea why or how it works but it does! */
+    <<set _count = 0>>
+    <<set _tag = $player.lowerBackRightSheath.weaponSlot1.id>>
+    <<for _count = 0; $inventory[_tag]; _count++>>
+      <<set _tag = $player.lowerBackRightSheath.weaponSlot1.id + (_count + 1)>>
+    <</for>>
+    <<set $inventory[_tag] = $player.lowerBackRightSheath.weaponSlot1>>
+    <<set $player.lowerBackRightSheath.weaponSlot1 to {name: "None"} >> 
+    <<goto "Wardrobe">>
+  <</link>><</if>> | left sheath:<<if !$player.lowerBackLeftSheath.weaponSlot1 or $player.lowerBackLeftSheath.weaponSlot1.name === "None">> None <<else>> <<link "$player.lowerBackLeftSheath.weaponSlot1.name">> 
+  /* Same code as personality select. I have no idea why or how it works but it does! */
+    <<set _count = 0>>
+    <<set _tag = $player.lowerBackLeftSheath.weaponSlot1.id>>
+    <<for _count = 0; $inventory[_tag]; _count++>>
+      <<set _tag = $player.lowerBackLeftSheath.weaponSlot1.id + (_count + 1)>>
+    <</for>>
+    <<set $inventory[_tag] = $player.lowerBackLeftSheath.weaponSlot1>>
+    <<set $player.lowerBackLeftSheath.weaponSlot1 to {name: "None"} >> 
+    <<goto "Wardrobe">>
+  <</link>><</if>><</if>>
+  <<if $player.hipsSheath !== "None">> Hips sword sheath right:<<if !$player.hipsSheath.weaponSlot1 or $player.hipsSheath.weaponSlot1.name === "None">> None <<else>> <<link "$player.hipsSheath.weaponSlot1.name">> 
+  /* Same code as personality select. I have no idea why or how it works but it does! */
+    <<set _count = 0>>
+    <<set _tag = $player.hipsSheath.weaponSlot1.id>>
+    <<for _count = 0; $inventory[_tag]; _count++>>
+      <<set _tag = $player.hipsSheath.weaponSlot1.id + (_count + 1)>>
+    <</for>>
+    <<set $inventory[_tag] = $player.hipsSheath.weaponSlot1>>
+    <<set $player.hipsSheath.weaponSlot1 to {name: "None"} >> 
+    <<goto "Wardrobe">>
+  <</link>><</if>> | mace sheath right:<<if !$player.hipsSheath.weaponSlot2 or $player.hipsSheath.weaponSlot2.name === "None">> None <<else>> <<link "$player.hipsSheath.weaponSlot2.name">> 
+  /* Same code as personality select. I have no idea why or how it works but it does! */
+    <<set _count = 0>>
+    <<set _tag = $player.hipsSheath.weaponSlot2.id>>
+    <<for _count = 0; $inventory[_tag]; _count++>>
+      <<set _tag = $player.hipsSheath.weaponSlot2.id + (_count + 1)>>
+    <</for>>
+    <<set $inventory[_tag] = $player.hipsSheath.weaponSlot2>>
+    <<set $player.hipsSheath.weaponSlot2 to {name: "None"} >> 
+    <<goto "Wardrobe">>
+  <</link>><</if>> | sword sheath left:<<if !$player.hipsSheath.weaponSlot3 or $player.hipsSheath.weaponSlot3.name === "None">> None <<else>> <<link "$player.hipsSheath.weaponSlot3.name">> 
+  /* Same code as personality select. I have no idea why or how it works but it does! */
+    <<set _count = 0>>
+    <<set _tag = $player.hipsSheath.weaponSlot3.id>>
+    <<for _count = 0; $inventory[_tag]; _count++>>
+      <<set _tag = $player.hipsSheath.weaponSlot3.id + (_count + 1)>>
+    <</for>>
+    <<set $inventory[_tag] = $player.hipsSheath.weaponSlot3>>
+    <<set $player.hipsSheath.weaponSlot3 to {name: "None"} >> 
+    <<goto "Wardrobe">>
+  <</link>><</if>> | mace sheath left:<<if !$player.hipsSheath.weaponSlot4 or $player.hipsSheath.weaponSlot4.name === "None">> None <<else>> <<link "$player.hipsSheath.weaponSlot4.name">> 
+  /* Same code as personality select. I have no idea why or how it works but it does! */
+    <<set _count = 0>>
+    <<set _tag = $player.hipsSheath.weaponSlot4.id>>
+    <<for _count = 0; $inventory[_tag]; _count++>>
+      <<set _tag = $player.hipsSheath.weaponSlot4.id + (_count + 1)>>
+    <</for>>
+    <<set $inventory[_tag] = $player.hipsSheath.weaponSlot4>>
+    <<set $player.hipsSheath.weaponSlot4 to {name: "None"} >> 
+    <<goto "Wardrobe">>
+  <</link>><</if>><</if>></nobr>
 Weapon damage:
 Slash: <<= $weaponSlashDMG.toFixed(2)>>
 Pierce: <<= $weaponPierceDMG.toFixed(2)>>
@@ -258,6 +353,12 @@ Blunt: <<= $armorBluntDEF.toFixed(2)>>
     <<set $inventory.boarMeat.count += 1>>
   <</if>>
 <</link>>| 
+<<link [[Starter Sheaths x1|Wardrobe]]>>
+<<set $inventory.starterHeavySheath = clone(setup.armors.starterHeavySheath)>>
+<<set $inventory.starterHipsSheath = clone(setup.armors.starterHipsSheath)>>
+<<set $inventory.starterLowerBackSheath = clone(setup.armors.starterLowerBackSheath)>>
+<<set $inventory.starterSheath = clone(setup.armors.starterSheath)>>
+<</link>>
 <</nobr>>
 
 Front: 
@@ -339,7 +440,7 @@ Back:
 
             <<if _item.tags.includes("weapon")>>
 
-                <<if $player.rightHand is "None">>
+                <<if $player.rightHand.name is "None">>
                     <<link "Equip right hand">>
                         <<set $player.rightHand = clone($inventory[_i])>>
                         <<run delete $inventory[_i]>>
@@ -349,7 +450,7 @@ Back:
                     Unaquipable
                 <</if>>
                  | 
-                <<if $player.leftHand is "None">>
+                <<if $player.leftHand.name is "None">>
                     <<link "Equip left hand">>
                         <<set $player.leftHand = clone($inventory[_i])>>
                         <<run delete $inventory[_i]>>
@@ -358,7 +459,68 @@ Back:
                 <<else>>
                     Unnaquipable |
                 <</if>>
-
+                <<if $player.backLeftSheath?.tags?.includes("back light sheath") && $inventory[_i].tags.includes("sword") && $player.backLeftSheath.weaponSlot1.name === "None">>
+                  <<link "Equip left back">>
+                    <<set $player.backLeftSheath.weaponSlot1 = clone($inventory[_i])>>
+                    <<run delete $inventory[_i]>>
+                    <<goto "Wardrobe">>
+                  <</link>> |
+                <<elseif $player.backLeftSheath?.tags?.includes("back heavy sheath") && $inventory[_i].tags.includes("heavy sword") && $player.backLeftSheath.weaponSlot1.name === "None">>
+                  <<link "Equip left back">>
+                    <<set $player.backLeftSheath.weaponSlot1 = clone($inventory[_i])>>
+                    <<run delete $inventory[_i]>>
+                    <<goto "Wardrobe">>
+                  <</link>> |
+                <<elseif $player.lowerBackLeftSheath?.tags?.includes("lower back sheath") && $inventory[_i].tags.includes("dagger") && $player.lowerBackLeftSheath.weaponSlot1.name === "None">>
+                  <<link "Equip left back">>
+                    <<set $player.lowerBackLeftSheath.weaponSlot1 = clone($inventory[_i])>>
+                    <<run delete $inventory[_i]>>
+                    <<goto "Wardrobe">>
+                  <</link>> |
+                <<elseif $player.hipsSheath?.tags?.includes("hips sheath") && ($inventory[_i].tags.includes("sword") or $inventory[_i].tags.includes("rapier")) && $player.hipsSheath.weaponSlot3.name === "None">>
+                  <<link "Equip left hip">>
+                    <<set $player.hipsSheath.weaponSlot3 = clone($inventory[_i])>>
+                    <<run delete $inventory[_i]>>
+                    <<goto "Wardrobe">>
+                  <</link>> |
+                <<elseif $player.hipsSheath?.tags?.includes("hips sheath") && $inventory[_i].tags.includes("mace") && $player.hipsSheath.weaponSlot4.name === "None">>
+                  <<link "Equip left hip">>
+                    <<set $player.hipsSheath.weaponSlot4 = clone($inventory[_i])>>
+                    <<run delete $inventory[_i]>>
+                    <<goto "Wardrobe">>
+                  <</link>> |
+                <</if>>
+                <<if $player.backRightSheath?.tags?.includes("back light sheath") && $inventory[_i].tags.includes("sword") && $player.backRightSheath.weaponSlot1.name === "None">>
+                  <<link "Equip right back">>
+                    <<set $player.backRightSheath.weaponSlot1 = clone($inventory[_i])>>
+                    <<run delete $inventory[_i]>>
+                    <<goto "Wardrobe">>
+                  <</link>> |
+                <<elseif $player.backRightSheath?.tags?.includes("back heavy sheath") && $inventory[_i].tags.includes("heavy sword") && $player.backRightSheath.weaponSlot1.name === "None">>
+                  <<link "Equip right back">>
+                    <<set $player.backRightSheath.weaponSlot1 = clone($inventory[_i])>>
+                    <<run delete $inventory[_i]>>
+                    <<goto "Wardrobe">>
+                  <</link>> |
+                <<elseif $player.lowerBackRightSheath?.tags?.includes("lower back sheath") && $inventory[_i].tags.includes("dagger") && $player.lowerBackRightSheath.weaponSlot1.name === "None">>
+                  <<link "Equip right back">>
+                    <<set $player.lowerBackRightSheath.weaponSlot1 = clone($inventory[_i])>>
+                    <<run delete $inventory[_i]>>
+                    <<goto "Wardrobe">>
+                  <</link>> |
+                <<elseif $player.hipsSheath?.tags?.includes("hips sheath") && ($inventory[_i].tags.includes("sword") or $inventory[_i].tags.includes("rapier")) && $player.hipsSheath.weaponSlot1.name === "None">>
+                  <<link "Equip right hip">>
+                    <<set $player.hipsSheath.weaponSlot1 = clone($inventory[_i])>>
+                    <<run delete $inventory[_i]>>
+                    <<goto "Wardrobe">>
+                  <</link>> |
+                <<elseif $player.hipsSheath?.tags?.includes("hips sheath") && $inventory[_i].tags.includes("mace") && $player.hipsSheath.weaponSlot2.name === "None">>
+                  <<link "Equip right hip">>
+                    <<set $player.hipsSheath.weaponSlot2 = clone($inventory[_i])>>
+                    <<run delete $inventory[_i]>>
+                    <<goto "Wardrobe">>
+                  <</link>> |
+                <</if>>
     		<</if>>
     		    <<if _item.tags.includes("armor")>>
                 <<link "Equip armor">>
@@ -369,6 +531,12 @@ Back:
                             <</script>>
                         <<else>>
                             <<set $player.helmet = clone($inventory[_i])>>
+                            <<set $armorSlashDEF += $player.helmet.armorSlashDEF>>
+                            <<set $armorPierceDEF += $player.helmet.armorPierceDEF>>
+                            <<set $armorBluntDEF += $player.helmet.armorBluntDEF>>
+                            <<set $armorMagicDEF += $player.helmet.armorMagicDEF>>
+                            <<set $bleedDef += $player.helmet.bleedDef>>
+                            <<set $maxStamina -= $player.helmet.staminaLoss>> 
                             <<run delete $inventory[_i]>>
                             <<goto "Wardrobe">>
                         <</if>>
@@ -379,6 +547,12 @@ Back:
                             <</script>>
                         <<else>>
                             <<set $player.chestplate = clone($inventory[_i])>>
+                            <<set $armorSlashDEF += $player.chestplate.armorSlashDEF>>
+                            <<set $armorPierceDEF += $player.chestplate.armorPierceDEF>>
+                            <<set $armorBluntDEF += $player.chestplate.armorBluntDEF>>
+                            <<set $armorMagicDEF += $player.chestplate.armorMagicDEF>>
+                            <<set $bleedDef += $player.chestplate.bleedDef>>
+                            <<set $maxStamina -= $player.chestplate.staminaLoss>> 
                             <<run delete $inventory[_i]>>
                             <<goto "Wardrobe">>
                         <</if>>
@@ -389,6 +563,12 @@ Back:
                             <</script>>
                         <<else>>
                             <<set $player.leggings = clone($inventory[_i])>>
+                            <<set $armorSlashDEF += $player.leggings.armorSlashDEF>>
+                            <<set $armorPierceDEF += $player.leggings.armorPierceDEF>>
+                            <<set $armorBluntDEF += $player.leggings.armorBluntDEF>>
+                            <<set $armorMagicDEF += $player.leggings.armorMagicDEF>>
+                            <<set $bleedDef += $player.leggings.bleedDef>>
+                            <<set $maxStamina -= $player.leggings.staminaLoss>> 
                             <<run delete $inventory[_i]>>
                             <<goto "Wardrobe">>
                         <</if>>
@@ -398,7 +578,13 @@ Back:
                               UI.alert("You have already equipped something in that slot!<br>Unequip it first.");
                             <</script>>
                         <<else>>
-                            <<set $player.boots = clone($inventory[_i])>>
+                            <<set $player.bootsArmor = clone($inventory[_i])>>
+                            <<set $armorSlashDEF += $player.bootsArmor.armorSlashDEF>>
+                            <<set $armorPierceDEF += $player.bootsArmor.armorPierceDEF>>
+                            <<set $armorBluntDEF += $player.bootsArmor.armorBluntDEF>>
+                            <<set $armorMagicDEF += $player.bootsArmor.armorMagicDEF>>
+                            <<set $bleedDef += $player.bootsArmor.bleedDef>>
+                            <<set $maxStamina -= $player.bootsArmor.staminaLoss>> 
                             <<run delete $inventory[_i]>>
                             <<goto "Wardrobe">>
                         <</if>>
@@ -442,6 +628,98 @@ Back:
                 <</link>>
                 | 
             <</if>>
+            <<if _item.tags.includes("sheath")>>
+              <<if !$inventory[_i].tags.includes("hips sheath")>>
+                <<link "Equip on right">>
+                    <<if $inventory[_i].tags.includes("back light sheath")>>
+                          <<if $player.backRightSheath !== "None">>
+                            <<script>>
+                              UI.alert("You have already equipped something in that slot!<br>Unequip it first.");
+                            <</script>>
+                        <<else>>
+                            <<set $player.backRightSheath = clone($inventory[_i])>>
+                            <<set $maxStamina -= $player.backRightSheath.staminaLoss>>
+                            <<run delete $inventory[_i]>>
+                            <<goto "Wardrobe">>
+                        <</if>>
+                    <<elseif $inventory[_i].tags.includes("back heavy sheath")>>
+                        <<if $player.backRightSheath !== "None">>
+                            <<script>>
+                              UI.alert("You have already equipped something in that slot!<br>Unequip it first.");
+                            <</script>>
+                        <<else>>
+                            <<set $player.backRightSheath = clone($inventory[_i])>>
+                            <<set $maxStamina -= $player.backRightSheath.staminaLoss>>
+                            <<run delete $inventory[_i]>>
+                            <<goto "Wardrobe">>
+                        <</if>>
+                    <<elseif $inventory[_i].tags.includes("lower back sheath")>>
+                        <<if $player.lowerBackRightSheath !== "None">>
+                            <<script>>
+                              UI.alert("You have already equipped something in that slot!<br>Unequip it first.");
+                            <</script>>
+                        <<else>>
+                            <<set $player.lowerBackRightSheath = clone($inventory[_i])>>
+                            <<set $maxStamina -= $player.lowerBackRightSheath.staminaLoss>>
+                            <<run delete $inventory[_i]>>
+                            <<goto "Wardrobe">>
+                        <</if>>
+                    <</if>>
+                <</link>>
+                | 
+                <<link "Equip on left">>
+                    <<if $inventory[_i].tags.includes("back light sheath")>>
+                          <<if $player.backLeftSheath !== "None">>
+                            <<script>>
+                              UI.alert("You have already equipped something in that slot!<br>Unequip it first.");
+                            <</script>>
+                        <<else>>
+                            <<set $player.backLeftSheath = clone($inventory[_i])>>
+                            <<set $maxStamina -= $player.backLeftSheath.staminaLoss>>
+                            <<run delete $inventory[_i]>>
+                            <<goto "Wardrobe">>
+                        <</if>>
+                    <<elseif $inventory[_i].tags.includes("back heavy sheath")>>
+                        <<if $player.backLeftSheath !== "None">>
+                            <<script>>
+                              UI.alert("You have already equipped something in that slot!<br>Unequip it first.");
+                            <</script>>
+                        <<else>>
+                            <<set $player.backLeftSheath = clone($inventory[_i])>>
+                            <<set $maxStamina -= $player.backLeftSheath.staminaLoss>>
+                            <<run delete $inventory[_i]>>
+                            <<goto "Wardrobe">>
+                        <</if>>
+                    <<elseif $inventory[_i].tags.includes("lower back sheath")>>
+                        <<if $player.lowerBackLeftSheath !== "None">>
+                            <<script>>
+                              UI.alert("You have already equipped something in that slot!<br>Unequip it first.");
+                            <</script>>
+                        <<else>>
+                            <<set $player.lowerBackLeftSheath = clone($inventory[_i])>>
+                            <<set $maxStamina -= $player.lowerBackLeftSheath.staminaLoss>>
+                            <<run delete $inventory[_i]>>
+                            <<goto "Wardrobe">>
+                        <</if>>
+                    <</if>>
+                <</link>>
+                | 
+              <<else>>
+                <<link "Equip">>
+                  <<if $player.hipsSheath !== "None">>
+                    <<script>>
+                      UI.alert("You have already equipped something in that slot!<br>Unequip it first.");
+                    <</script>>
+                  <<else>>
+                    <<set $player.hipsSheath = clone($inventory[_i])>>
+                    <<set $maxStamina -= $player.hipsSheath.staminaLoss>>
+                    <<run delete $inventory[_i]>>
+                    <<goto "Wardrobe">>
+                  <</if>>
+                <</link>>
+                | 
+              <</if>>
+            <</if>>
             <<link "Remove 1">>
                 <<if $inventory[_i].count > 1>>
                     <<set $inventory[_i].count -= 1>>
@@ -473,3 +751,7 @@ Back:
     <</capture>>
 <</for>>
 <</nobr>>
+
+<<link "Go back">>
+<<goto $lastVisitedPassage1>>
+<</link>>

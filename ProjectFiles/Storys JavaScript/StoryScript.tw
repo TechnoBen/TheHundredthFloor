@@ -1,4 +1,7 @@
 :: StoryScript [script]
+
+importScripts("Audio/music.js");
+
 Save.onSave.add(function (save) {
     save.desc = State.variables.gamename + ":" + " Level: " + State.variables.Level.toFixed(0) + " HP: " + State.variables.CurHP.toFixed(0) + "/" + State.variables.MaxHP.toFixed(0) + " XP: " + State.variables.CurXP.toFixed(0) + "/" + State.variables.MaxXP.toFixed(0);
 });
@@ -830,6 +833,7 @@ Template.add("s",`<img class="status" src = "Textures/Statuses/Slash.png">`);
 
 Template.add("dmg",`<br><img class="status" src = "Textures/Statuses/DMG.png">`);
 Template.add("stm",`| <img class="status" src = "Textures/Statuses/STM.png">`);
+Template.add("stm1",`<img class="status" src = "Textures/Statuses/STM.png">`);
 
 Template.add("beforeattack",`<br><span class="onhit">[Before attack]</span>`);
 Template.add("onhit",`<br><span class="onhit">[On hit]</span>`);
@@ -1748,6 +1752,21 @@ Config.saves.isAllowed = function () {
 !function(){$(document).on("dblclick","#ui-bar",function(){$("#ui-bar").toggleClass("stowed")});}();
 
 //SETTINGS//
+
+// volume settings by hiev
+// Setting up a volume control for the settings property 'masterVolume' w/ callback
+function masterVolumeHandler() {
+    SimpleAudio.volume(settings["masterVolume"] / 10);
+}
+Setting.addRange("masterVolume", {
+    label    : "Volume slider",
+    min      : 0,
+    max      : 10,
+    step     : 1,
+    onInit   : masterVolumeHandler,
+    onChange : masterVolumeHandler
+}); // default value not defined, so max value (10) is used
+
 // change font size
 var settingFontSize = ["100%","110%","120%","130%","140%", "150%"];
 var resizeFont = function() {

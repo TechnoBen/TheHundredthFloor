@@ -96,6 +96,11 @@
     <</if>>
 <</if>>
 
+	<img class="skin" @src = "$player.backLeftSheath.weaponSlot1?.spriteSheathedLBack"/>
+	<img class="skin" @src = "$player.backRightSheath.weaponSlot1?.spriteSheathedRBack"/>
+	<img class="skin" @src = "$player.lowerBackLeftSheath.weaponSlot1?.spriteSheathedLBack"/>
+	<img class="skin" @src = "$player.lowerBackRightSheath.weaponSlot1?.spriteSheathedRBack"/>
+
 <<if settings.hair == true && $player.helmet !== "">>
 	<img class="skin" @src = "$player.hair?.back"/>
 <</if>>
@@ -109,12 +114,17 @@
 	<<elseif settings.boobs === false or $gender is "Male">>
 		<img class="skin" @src = "$player.body?.spriteMale"/>
 	<</if>>
+
+<<if $player.stats.leftArmHP >= 1>>
 	<img class="skin" @src = "$player.body?.spriteLeftArm"/>
+<</if>>
 
 <<if settings.clothes == true>>
 	<img class="skin" @src = "$player.boots?.sprite"/>
 	<img class="skin" @src = "$player.pants?.sprite"/>
-	<img class="skin" @src = "$player.shirt?.spriteLHand"/>
+	<<if $player.stats.leftArmHP >= 1>>
+		<img class="skin" @src = "$player.shirt?.spriteLHand"/>
+	<</if>>
 	<<if settings.boobs === true or $gender is "Female">>
 		<img class="skin" @src = "$player.shirt?.spriteFemale"/>
 	<<elseif settings.boobs === false or $gender is "Male">>
@@ -125,7 +135,9 @@
 <<if settings.armor === true>>
 	<img class="skin" @src = "$player.bootsArmor?.sprite"/>
 	<img class="skin" @src = "$player.leggings?.sprite"/>
-	<img class="skin" @src = "$player.chestplate?.spriteLHand"/>
+	<<if $player.stats.leftArmHP >= 1>>
+		<img class="skin" @src = "$player.chestplate?.spriteLHand"/>
+	<</if>>
 	<<if settings.boobs === true or $gender is "Female">>
 		<img class="skin" @src = "$player.chestplate?.spriteFemale"/>
 	<<elseif settings.boobs === false or $gender is "Male">>
@@ -133,13 +145,15 @@
 	<</if>>
 <</if>>
 
+<<if $player.stats.rightArmHP >= 1>>
 	<img class="skin" @src = "$player.body?.spriteRightArm"/>
+<</if>>
 
-<<if settings.clothes == true>>
+<<if settings.clothes == true && $player.stats.rightArmHP >= 1>>
 	<img class="skin" @src = "$player.shirt?.spriteRHand"/>
 <</if>>
 
-<<if settings.armor == true>>
+<<if settings.armor == true && $player.stats.rightArmHP >= 1>>
 	<img class="skin" @src = "$player.chestplate?.spriteRHand"/>
 <</if>>
 
@@ -160,29 +174,24 @@
 
 	<img class="skin" @src = "$player.necklace?.sprite"/>
 
-	<img class="skin" @src = "$player.lowerBack2?.sprite"/>
-	<img class="skin" @src = "$player.lowerBack1?.sprite"/>
-	<img class="skin" @src = "$player.back2?.sprite"/>
-	<img class="skin" @src = "$player.back1?.sprite"/>
-
 <<if settings.capes == true>>
 	<img class="skin" @src = "$player.cape?.sprite"/>
 <</if>>
 
-	<img class="skin" @src = "$player.hipL?.sprite"/>
-	<img class="skin" @src = "$player.hipR?.sprite"/>
-	<img class="skin" @src = "$player.hipLmace?.sprite"/>
-	<img class="skin" @src = "$player.hipRmace?.sprite"/>
-	<img class="skin" @src = "$player.hipsSheathe?.sprite"/>
-	<img class="skin" @src = "$player.backLeftSheathe?.sprite"/>
-	<img class="skin" @src = "$player.backRightSheathe?.sprite"/>
-	<img class="skin" @src = "$player.lowerBackLeftSheathe?.sprite"/>
-	<img class="skin" @src = "$player.lowerBackRightSheathe?.sprite"/>
+	<img class="skin" @src = "$player.hipsSheath?.sprite"/>
+	<img class="skin" @src = "$player.backLeftSheath?.spriteL"/>
+	<img class="skin" @src = "$player.backRightSheath?.spriteR"/>
+	<img class="skin" @src = "$player.lowerBackLeftSheath?.spriteL"/>
+	<img class="skin" @src = "$player.lowerBackRightSheath?.spriteR"/>
+	<img class="skin" @src = "$player.hipsSheath.weaponSlot2?.spriteSheathRHips"/>
+	<img class="skin" @src = "$player.hipsSheath.weaponSlot4?.spriteSheathLHips"/>
+	<img class="skin" @src = "$player.hipsSheath.weaponSlot1?.spriteSheathRHips"/>
+	<img class="skin" @src = "$player.hipsSheath.weaponSlot3?.spriteSheathLHips"/>	
 
 /*hair*/
 <<if settings.hair == true && $player.helmet !== "">>
-	<img class="skin" @src = "$player.hair?.front"/>
-	<img class="skin" @src = "$player.hair?.top"/>
+	<img class="skin red" @src = "$player.hair?.front"/>
+	<img class="skin red" @src = "$player.hair?.top"/>
 <</if>>
 
 <<if settings.armor == true>>

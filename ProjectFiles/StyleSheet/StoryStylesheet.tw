@@ -125,6 +125,47 @@
  transform: rotate(35deg);
 }
 
+/* Hituro made this. Praise him. */
+label .macro-radiobutton {
+  display: none;
+}
+label:has(.macro-radiobutton) {
+  border: 1px solid white;
+  padding: 0em 0.4em;
+  cursor: pointer;
+  display: inline-block;
+  margin: 1px 0px;
+}
+label:has(.macro-radiobutton:checked) {
+  background: white;
+  color: black;
+}
+label:has(.macro-radiobutton) + label:has(.macro-radiobutton) {
+  border-left: none;
+}
+label:has(.macro-radiobutton):first-of-type {
+  border-top-left-radius: 0.4em;
+  border-bottom-left-radius: 0.4em;
+}
+label:has(.macro-radiobutton):last-of-type {
+  border-top-right-radius: 0.4em;
+  border-bottom-right-radius: 0.4em;
+}
+
+/*
+
+Do not look at this shit. Its meant to be custom colors that the players can pick. I didnt realize im biting into more that I could ever chew. What the FUCK is this custom color bullshit??? Fuck this shit! Seriously what the fuck CSS??? You cant color a single fuckass image without also coloring the background but when you wanna mask shit that just doesnt work without it getting complicated? Suck my ass.
+
+.applied-mask {
+  mask-mode: luminance;
+}
+
+.mask-source {
+	background-color: #97cd7a;
+}
+*/
+
+/* instead youre getting this predefined shit. fuck you css. i havent given up on custom colors just yet you cuck, ill figure you out. you dont scare me. */
 
 li#menu-item-restart {
 	display: none;
